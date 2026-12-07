@@ -14,5 +14,10 @@
     "source_link":"知识元所依据的来源文件，不代表语义关系。",
     "page_reference":"PDF页码按文件内页序计数。",
     "review_status":"自动抽取的知识元和主张需人工复核；human_reviewed=false表示尚未复核。"
+  },
+  "relation_model": {
+    "explicit":"由来源页面直接支持的语义关系，记录于relations.json。",
+    "inferred":"co-mention-same-page规则生成；仅表示两个名称在同一来源PDF页共现，记录支持页，不代表因果关系。",
+    "visualized":"显式关系与规则推导关系之和；来源文件链接单独保存在图谱数据中。"
   }
 }

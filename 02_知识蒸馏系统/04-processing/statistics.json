@@ -22,5 +22,8 @@
     "program": 8
   },
   "automatically_added_units": 736,
-  "sources_with_knowledge_units": 41
+  "sources_with_knowledge_units": 41,
+  "explicit_relations": 8,
+  "inferred_relations": 11100,
+  "visualized_relations": 11108
 }

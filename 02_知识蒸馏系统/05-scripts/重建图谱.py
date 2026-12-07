@@ -7,3 +7,5 @@ builder = root / '02_知识蒸馏系统' / '05-scripts' / '_build.py'
 runpy.run_path(str(builder), run_name='__main__')
 expander = root / '02_知识蒸馏系统' / '05-scripts' / '_expand.py'
 runpy.run_path(str(expander), run_name='__main__')
+relations = root / '02_知识蒸馏系统' / '05-scripts' / '_build_inferred.py'
+runpy.run_path(str(relations), run_name='__main__')
