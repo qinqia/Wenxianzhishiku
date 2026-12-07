@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "knowledge_unit_types": [
+    {"id":"person","label":"人物","description":"文献中有生卒年、身份或行动记录的历史人物。"},
+    {"id":"institution","label":"机构","description":"学校、协会、工厂、公司、工作室、政府部门等组织。"},
+    {"id":"place","label":"地点","description":"国家、城市、地区或其他具有设计史语境的地理实体。"},
+    {"id":"work","label":"作品","description":"文献中明确题名的设计、艺术、建筑、产品或其他作品。"},
+    {"id":"publication","label":"出版物","description":"文献中明确题名的书籍、杂志、报纸、期刊及其他出版物。"},
+    {"id":"term","label":"术语","description":"设计运动、风格、工艺、生产方式和理论概念。"},
+    {"id":"program","label":"课程/计划","description":"设计教育课程、培训、政府或行业项目。"},
+    {"id":"event","label":"事件","description":"战争、革命、博览会及其他有明确名称的历史事件。"}
+  ],
+  "evidence_model": {
+    "source_link":"知识元所依据的来源文件，不代表语义关系。",
+    "page_reference":"PDF页码按文件内页序计数。",
+    "review_status":"自动抽取的知识元和主张需人工复核；human_reviewed=false表示尚未复核。"
+  }
+}

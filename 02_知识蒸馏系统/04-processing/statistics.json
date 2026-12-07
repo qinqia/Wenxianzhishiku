@@ -3,12 +3,24 @@
   "pdf_pages": 1612,
   "extractable_pages": 1612,
   "text_characters": 2265461,
-  "knowledge_units": 21,
-  "claims": 25,
+  "knowledge_units": 757,
+  "claims": 761,
   "semantic_relations": 8,
-  "source_links": 25,
-  "topics": 5,
+  "source_links": 761,
+  "topics": 46,
   "themes": 2,
   "independent_source_groups": 1,
-  "human_reviewed_claims": 0
+  "human_reviewed_claims": 0,
+  "type_counts": {
+    "term": 92,
+    "institution": 67,
+    "place": 71,
+    "event": 19,
+    "person": 320,
+    "work": 90,
+    "publication": 90,
+    "program": 8
+  },
+  "automatically_added_units": 736,
+  "sources_with_knowledge_units": 41
 }

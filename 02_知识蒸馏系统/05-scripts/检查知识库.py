@@ -14,6 +14,10 @@ relations = read(SYS/'03-knowledge/relations.json')
 units = read(SYS/'03-knowledge/units.json')
 unit_ids = {x['id'] for x in units}; source_ids = {x['source_id'] for x in registry}
 errors=[]
+expected_types={'person','institution','place','work','publication','term','program','event'}
+actual_types={x.get('type') for x in units}
+if len(units)<400: errors.append(f"知识元少于400：{len(units)}")
+if actual_types != expected_types: errors.append(f"知识元类型不符合八类方案：{sorted(actual_types)}")
 for ev in evidence:
     if (ev['source_id'], int(ev['source_span'].removeprefix('PDF第').removesuffix('页'))) not in page_map:
         errors.append(f"证据页不存在: {ev['evidence_id']}")
