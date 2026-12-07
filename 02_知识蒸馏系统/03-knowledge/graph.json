@@ -1,0 +1,1527 @@
+{
+  "nodes": [
+    {
+      "id": "K001",
+      "title": "工业革命",
+      "name_en": "Industrial Revolution",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-12ed6141f19e9a4c"
+      ]
+    },
+    {
+      "id": "K002",
+      "title": "艺术与手工艺运动",
+      "name_en": "Arts and Crafts Movement",
+      "type": "movement",
+      "role": "subject",
+      "claims": [
+        "clm-52ea318e4a07269a",
+        "clm-0f537e8a1c33d24b"
+      ]
+    },
+    {
+      "id": "K003",
+      "title": "新艺术运动",
+      "name_en": "Art Nouveau",
+      "type": "movement",
+      "role": "subject",
+      "claims": [
+        "clm-ca637e02bf834fb8",
+        "clm-2f3542367b935650",
+        "clm-a00b9f6004ef5342"
+      ]
+    },
+    {
+      "id": "K004",
+      "title": "德意志制造联盟",
+      "name_en": "Deutscher Werkbund",
+      "type": "institution",
+      "role": "subject",
+      "claims": [
+        "clm-46fe4f6816c4ac37"
+      ]
+    },
+    {
+      "id": "K005",
+      "title": "包豪斯",
+      "name_en": "Bauhaus",
+      "type": "institution",
+      "role": "subject",
+      "claims": [
+        "clm-431bb0dc4ec287dd"
+      ]
+    },
+    {
+      "id": "K006",
+      "title": "构成主义",
+      "name_en": "Constructivism",
+      "type": "movement",
+      "role": "subject",
+      "claims": [
+        "clm-c8085ad303add6ba"
+      ]
+    },
+    {
+      "id": "K007",
+      "title": "现代设计",
+      "name_en": "Modern Design",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-cb3f39ff530893e5"
+      ]
+    },
+    {
+      "id": "K008",
+      "title": "大规模生产",
+      "name_en": "Mass Production",
+      "type": "process",
+      "role": "subject",
+      "claims": [
+        "clm-0d5bbc78ad7a3859"
+      ]
+    },
+    {
+      "id": "K009",
+      "title": "设计教育",
+      "name_en": "Design Education",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-9cdaf166631256af"
+      ]
+    },
+    {
+      "id": "K010",
+      "title": "劳动分工",
+      "name_en": "Division of Labour",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-9b106027e3ee5953"
+      ]
+    },
+    {
+      "id": "K011",
+      "title": "殖民贸易",
+      "name_en": "Colonial Trade",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-661d3a9a0e7b6308"
+      ]
+    },
+    {
+      "id": "K012",
+      "title": "中国早期工业化",
+      "name_en": "Early Industrialization in China",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-aa53a249bdd75c2f"
+      ]
+    },
+    {
+      "id": "K013",
+      "title": "通商口岸",
+      "name_en": "Treaty Ports",
+      "type": "place",
+      "role": "subject",
+      "claims": [
+        "clm-b9dfc6e813727d7e"
+      ]
+    },
+    {
+      "id": "K014",
+      "title": "标准化",
+      "name_en": "Standardization",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-74c4592eb8684a8c"
+      ]
+    },
+    {
+      "id": "K015",
+      "title": "世界博览会",
+      "name_en": "World Expositions",
+      "type": "event",
+      "role": "subject",
+      "claims": [
+        "clm-05a6fcd4cd061119"
+      ]
+    },
+    {
+      "id": "K016",
+      "title": "艺术与工业结合",
+      "name_en": "Art and Industry Integration",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-78337fba83e0b5d8",
+        "clm-f7a028c8cfb6000d"
+      ]
+    },
+    {
+      "id": "K017",
+      "title": "设计现代性",
+      "name_en": "Design Modernity",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-f692ee5efe1d2d49"
+      ]
+    },
+    {
+      "id": "K018",
+      "title": "苏联艺术生产政策",
+      "name_en": "Soviet Art and Production Policy",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-fdfc0119725c7fc3"
+      ]
+    },
+    {
+      "id": "K019",
+      "title": "日本现代化与设计",
+      "name_en": "Japanese Modernization and Design",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-6ba08787fbd1c6bb"
+      ]
+    },
+    {
+      "id": "K020",
+      "title": "工艺生产",
+      "name_en": "Craft Production",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-02bf93caf51d6ae9"
+      ]
+    },
+    {
+      "id": "K021",
+      "title": "公共宣传设计",
+      "name_en": "Publicity Design",
+      "type": "concept",
+      "role": "subject",
+      "claims": [
+        "clm-51fd4c73314d918d"
+      ]
+    },
+    {
+      "id": "S001",
+      "type": "source_document",
+      "title": "参考文献",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/参考文献.pdf",
+      "pages": 11,
+      "characters": 25338
+    },
+    {
+      "id": "S002",
+      "type": "source_document",
+      "title": "导论",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/导论.pdf",
+      "pages": 3,
+      "characters": 2721
+    },
+    {
+      "id": "S003",
+      "type": "source_document",
+      "title": "目录",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/目录.pdf",
+      "pages": 2,
+      "characters": 637
+    },
+    {
+      "id": "S004",
+      "type": "source_document",
+      "title": "第20章苏联",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第20章苏联.pdf",
+      "pages": 33,
+      "characters": 43850
+    },
+    {
+      "id": "S005",
+      "type": "source_document",
+      "title": "第21章魏玛德国",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第21章魏玛德国.pdf",
+      "pages": 44,
+      "characters": 59239
+    },
+    {
+      "id": "S006",
+      "type": "source_document",
+      "title": "第22章法国",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第22章法国.pdf",
+      "pages": 34,
+      "characters": 43365
+    },
+    {
+      "id": "S007",
+      "type": "source_document",
+      "title": "第23章英国",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第23章英国.pdf",
+      "pages": 38,
+      "characters": 54374
+    },
+    {
+      "id": "S008",
+      "type": "source_document",
+      "title": "第24章西欧与南欧",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第24章西欧与南欧.pdf",
+      "pages": 72,
+      "characters": 100834
+    },
+    {
+      "id": "S009",
+      "type": "source_document",
+      "title": "第25章中欧和东欧",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第25章中欧和东欧.pdf",
+      "pages": 70,
+      "characters": 99048
+    },
+    {
+      "id": "S010",
+      "type": "source_document",
+      "title": "第26章 斯堪的纳维亚",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第26章 斯堪的纳维亚.pdf",
+      "pages": 32,
+      "characters": 42946
+    },
+    {
+      "id": "S011",
+      "type": "source_document",
+      "title": "第27章意大利、德国、苏联和葡萄牙",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第27章意大利、德国、苏联和葡萄牙.pdf",
+      "pages": 70,
+      "characters": 91871
+    },
+    {
+      "id": "S012",
+      "type": "source_document",
+      "title": "第28章美国",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第28章美国.pdf",
+      "pages": 98,
+      "characters": 145585
+    },
+    {
+      "id": "S013",
+      "type": "source_document",
+      "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第29章 拉丁美洲：古巴、墨西哥和巴西.pdf",
+      "pages": 64,
+      "characters": 98838
+    },
+    {
+      "id": "S014",
+      "type": "source_document",
+      "title": "第30章 拉丁美洲：智利、阿根廷",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第30章 拉丁美洲：智利、阿根廷.pdf",
+      "pages": 43,
+      "characters": 62780
+    },
+    {
+      "id": "S015",
+      "type": "source_document",
+      "title": "第31章英联邦国家：加拿大、澳大利亚和新西兰",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第31章英联邦国家：加拿大、澳大利亚和新西兰.pdf",
+      "pages": 71,
+      "characters": 112214
+    },
+    {
+      "id": "S016",
+      "type": "source_document",
+      "title": "第32章 近东及中东地区",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第32章 近东及中东地区.pdf",
+      "pages": 79,
+      "characters": 111031
+    },
+    {
+      "id": "S017",
+      "type": "source_document",
+      "title": "第33章非洲",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第33章非洲.pdf",
+      "pages": 46,
+      "characters": 70891
+    },
+    {
+      "id": "S018",
+      "type": "source_document",
+      "title": "第34章 亚洲：印度、缅甸及其他地区",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第34章 亚洲：印度、缅甸及其他地区.pdf",
+      "pages": 29,
+      "characters": 40451
+    },
+    {
+      "id": "S019",
+      "type": "source_document",
+      "title": "第35章亚洲：中国和暹罗",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第35章亚洲：中国和暹罗.pdf",
+      "pages": 31,
+      "characters": 42463
+    },
+    {
+      "id": "S020",
+      "type": "source_document",
+      "title": "第36章亚洲：日本",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第36章亚洲：日本.pdf",
+      "pages": 50,
+      "characters": 67480
+    },
+    {
+      "id": "S021",
+      "type": "source_document",
+      "title": "第37章二战时期",
+      "name_en": "",
+      "pdf": "世界设计史II_章节切分/第37章二战时期.pdf",
+      "pages": 78,
+      "characters": 100660
+    },
+    {
+      "id": "S022",
+      "type": "source_document",
+      "title": "1目录",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/1目录.pdf",
+      "pages": 2,
+      "characters": 688
+    },
+    {
+      "id": "S023",
+      "type": "source_document",
+      "title": "2主编序作者序",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/2主编序作者序.pdf",
+      "pages": 5,
+      "characters": 6308
+    },
+    {
+      "id": "S024",
+      "type": "source_document",
+      "title": "3总论",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/3总论.pdf",
+      "pages": 8,
+      "characters": 10643
+    },
+    {
+      "id": "S025",
+      "type": "source_document",
+      "title": "4个人附记",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/4个人附记.pdf",
+      "pages": 7,
+      "characters": 8619
+    },
+    {
+      "id": "S026",
+      "type": "source_document",
+      "title": "5第1章史前时代",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/5第1章史前时代.pdf",
+      "pages": 10,
+      "characters": 10116
+    },
+    {
+      "id": "S027",
+      "type": "source_document",
+      "title": "6第2章早期文明",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/6第2章早期文明.pdf",
+      "pages": 20,
+      "characters": 22719
+    },
+    {
+      "id": "S028",
+      "type": "source_document",
+      "title": "第10章手工艺理想与艺术运动：英国及其他地区",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第10章手工艺理想与艺术运动：英国及其他地区.pdf",
+      "pages": 34,
+      "characters": 49079
+    },
+    {
+      "id": "S029",
+      "type": "source_document",
+      "title": "第11章 博览会时代：英国之外的欧洲",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第11章 博览会时代：英国之外的欧洲.pdf",
+      "pages": 33,
+      "characters": 44433
+    },
+    {
+      "id": "S030",
+      "type": "source_document",
+      "title": "第12章 新艺术和装饰的冲动",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第12章 新艺术和装饰的冲动.pdf",
+      "pages": 54,
+      "characters": 75066
+    },
+    {
+      "id": "S031",
+      "type": "source_document",
+      "title": "第13章美国",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第13章美国.pdf",
+      "pages": 63,
+      "characters": 101846
+    },
+    {
+      "id": "S032",
+      "type": "source_document",
+      "title": "第14章 加拿大、澳大利亚和新西兰",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第14章 加拿大、澳大利亚和新西兰.pdf",
+      "pages": 36,
+      "characters": 50905
+    },
+    {
+      "id": "S033",
+      "type": "source_document",
+      "title": "第15章其他各个地区的初步工业化",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第15章其他各个地区的初步工业化.pdf",
+      "pages": 30,
+      "characters": 42416
+    },
+    {
+      "id": "S034",
+      "type": "source_document",
+      "title": "第16章亚非地区及前工业化国家",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第16章亚非地区及前工业化国家.pdf",
+      "pages": 25,
+      "characters": 31150
+    },
+    {
+      "id": "S035",
+      "type": "source_document",
+      "title": "第17章 欧美现代设计",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第17章 欧美现代设计.pdf",
+      "pages": 58,
+      "characters": 85005
+    },
+    {
+      "id": "S036",
+      "type": "source_document",
+      "title": "第18章 先锋派的艺术与文学",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第18章 先锋派的艺术与文学.pdf",
+      "pages": 30,
+      "characters": 41986
+    },
+    {
+      "id": "S037",
+      "type": "source_document",
+      "title": "第19章第一次世界大战",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第19章第一次世界大战.pdf",
+      "pages": 12,
+      "characters": 12151
+    },
+    {
+      "id": "S038",
+      "type": "source_document",
+      "title": "第3章 古典时期和早期拜占庭",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第3章 古典时期和早期拜占庭.pdf",
+      "pages": 14,
+      "characters": 15297
+    },
+    {
+      "id": "S039",
+      "type": "source_document",
+      "title": "第4章 中世纪欧洲和伊斯兰世界",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第4章 中世纪欧洲和伊斯兰世界.pdf",
+      "pages": 20,
+      "characters": 23136
+    },
+    {
+      "id": "S040",
+      "type": "source_document",
+      "title": "第5章亚洲、非洲和美洲",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第5章亚洲、非洲和美洲.pdf",
+      "pages": 19,
+      "characters": 20767
+    },
+    {
+      "id": "S041",
+      "type": "source_document",
+      "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第6章 欧洲文艺复兴与奥斯曼帝国.pdf",
+      "pages": 44,
+      "characters": 64390
+    },
+    {
+      "id": "S042",
+      "type": "source_document",
+      "title": "第7章文化的交汇",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第7章文化的交汇.pdf",
+      "pages": 29,
+      "characters": 40604
+    },
+    {
+      "id": "S043",
+      "type": "source_document",
+      "title": "第8章 欧洲与美国的工业革命",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第8章 欧洲与美国的工业革命.pdf",
+      "pages": 38,
+      "characters": 52430
+    },
+    {
+      "id": "S044",
+      "type": "source_document",
+      "title": "第9章博览会时代：英国",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/第9章博览会时代：英国.pdf",
+      "pages": 22,
+      "characters": 38302
+    },
+    {
+      "id": "S045",
+      "type": "source_document",
+      "title": "译后记",
+      "name_en": "",
+      "pdf": "世界设计史I_章节切分/译后记.pdf",
+      "pages": 1,
+      "characters": 789
+    }
+  ],
+  "links": [
+    {
+      "id": "R001",
+      "subject": "K001",
+      "predicate": "形成条件关联",
+      "object": "K008",
+      "claim_id": "clm-12ed6141f19e9a4c",
+      "evidence_id": "evd-001",
+      "kind": "explicit",
+      "fingerprint": "5edd976db81c544e973fed839142dcec9e8c87a63f11bef1d2aabffa384208db",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R002",
+      "subject": "K002",
+      "predicate": "批评",
+      "object": "K010",
+      "claim_id": "clm-52ea318e4a07269a",
+      "evidence_id": "evd-002",
+      "kind": "explicit",
+      "fingerprint": "337706e9324143ab19ca2b2783a8cdd13d81c38016f8d5e3e376bed927ddcfe3",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R003",
+      "subject": "K003",
+      "predicate": "传播关联",
+      "object": "K002",
+      "claim_id": "clm-2f3542367b935650",
+      "evidence_id": "evd-005",
+      "kind": "explicit",
+      "fingerprint": "73974eeabf3d46a86221ce3cd525b9826da95f25d703168e4dc7a7ea8888a893",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R004",
+      "subject": "K004",
+      "predicate": "参与讨论",
+      "object": "K014",
+      "claim_id": "clm-46fe4f6816c4ac37",
+      "evidence_id": "evd-007",
+      "kind": "explicit",
+      "fingerprint": "9cc352f18edf4ae31b23f9028ce903a9c6dd4b27f3f975b12a46d3a67dc0135c",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R005",
+      "subject": "K005",
+      "predicate": "采用教学组织",
+      "object": "K009",
+      "claim_id": "clm-431bb0dc4ec287dd",
+      "evidence_id": "evd-009",
+      "kind": "explicit",
+      "fingerprint": "8ce865bc2160c0254fd1a959e96cec1e25641afc77d36c2971bcaf669e0c6014",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R006",
+      "subject": "K012",
+      "predicate": "受竞争影响",
+      "object": "K013",
+      "claim_id": "clm-b9dfc6e813727d7e",
+      "evidence_id": "evd-017",
+      "kind": "explicit",
+      "fingerprint": "8a56866aa9dbf7705afe003bf3ea3ffbe42f73a8f5be39e850dab4f1a3aaa060",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R007",
+      "subject": "K016",
+      "predicate": "机构化推进",
+      "object": "K004",
+      "claim_id": "clm-f7a028c8cfb6000d",
+      "evidence_id": "evd-020",
+      "kind": "explicit",
+      "fingerprint": "b5ffb8afd83d21518c2f8a0676ca78b4932177e75fbc441e49a23cdb688f652a",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "R008",
+      "subject": "K018",
+      "predicate": "提出目标",
+      "object": "K016",
+      "claim_id": "clm-fdfc0119725c7fc3",
+      "evidence_id": "evd-022",
+      "kind": "explicit",
+      "fingerprint": "c343c8ff0e499447fa0fc4243e5b4c39541f2a871904c361504a60f1e7a8a38d",
+      "verdict": "supported",
+      "review_method": "AI逐页语义对照"
+    },
+    {
+      "id": "L-clm-12ed6141f19e9a4c",
+      "subject": "S043",
+      "predicate": "提供证据",
+      "object": "K001",
+      "kind": "source_link",
+      "claim_id": "clm-12ed6141f19e9a4c"
+    },
+    {
+      "id": "L-clm-52ea318e4a07269a",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K002",
+      "kind": "source_link",
+      "claim_id": "clm-52ea318e4a07269a"
+    },
+    {
+      "id": "L-clm-0f537e8a1c33d24b",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K002",
+      "kind": "source_link",
+      "claim_id": "clm-0f537e8a1c33d24b"
+    },
+    {
+      "id": "L-clm-ca637e02bf834fb8",
+      "subject": "S030",
+      "predicate": "提供证据",
+      "object": "K003",
+      "kind": "source_link",
+      "claim_id": "clm-ca637e02bf834fb8"
+    },
+    {
+      "id": "L-clm-2f3542367b935650",
+      "subject": "S030",
+      "predicate": "提供证据",
+      "object": "K003",
+      "kind": "source_link",
+      "claim_id": "clm-2f3542367b935650"
+    },
+    {
+      "id": "L-clm-a00b9f6004ef5342",
+      "subject": "S030",
+      "predicate": "提供证据",
+      "object": "K003",
+      "kind": "source_link",
+      "claim_id": "clm-a00b9f6004ef5342"
+    },
+    {
+      "id": "L-clm-46fe4f6816c4ac37",
+      "subject": "S005",
+      "predicate": "提供证据",
+      "object": "K004",
+      "kind": "source_link",
+      "claim_id": "clm-46fe4f6816c4ac37"
+    },
+    {
+      "id": "L-clm-78337fba83e0b5d8",
+      "subject": "S035",
+      "predicate": "提供证据",
+      "object": "K016",
+      "kind": "source_link",
+      "claim_id": "clm-78337fba83e0b5d8"
+    },
+    {
+      "id": "L-clm-431bb0dc4ec287dd",
+      "subject": "S005",
+      "predicate": "提供证据",
+      "object": "K005",
+      "kind": "source_link",
+      "claim_id": "clm-431bb0dc4ec287dd"
+    },
+    {
+      "id": "L-clm-c8085ad303add6ba",
+      "subject": "S004",
+      "predicate": "提供证据",
+      "object": "K006",
+      "kind": "source_link",
+      "claim_id": "clm-c8085ad303add6ba"
+    },
+    {
+      "id": "L-clm-cb3f39ff530893e5",
+      "subject": "S035",
+      "predicate": "提供证据",
+      "object": "K007",
+      "kind": "source_link",
+      "claim_id": "clm-cb3f39ff530893e5"
+    },
+    {
+      "id": "L-clm-0d5bbc78ad7a3859",
+      "subject": "S035",
+      "predicate": "提供证据",
+      "object": "K008",
+      "kind": "source_link",
+      "claim_id": "clm-0d5bbc78ad7a3859"
+    },
+    {
+      "id": "L-clm-9cdaf166631256af",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K009",
+      "kind": "source_link",
+      "claim_id": "clm-9cdaf166631256af"
+    },
+    {
+      "id": "L-clm-9b106027e3ee5953",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K010",
+      "kind": "source_link",
+      "claim_id": "clm-9b106027e3ee5953"
+    },
+    {
+      "id": "L-clm-661d3a9a0e7b6308",
+      "subject": "S035",
+      "predicate": "提供证据",
+      "object": "K011",
+      "kind": "source_link",
+      "claim_id": "clm-661d3a9a0e7b6308"
+    },
+    {
+      "id": "L-clm-aa53a249bdd75c2f",
+      "subject": "S019",
+      "predicate": "提供证据",
+      "object": "K012",
+      "kind": "source_link",
+      "claim_id": "clm-aa53a249bdd75c2f"
+    },
+    {
+      "id": "L-clm-b9dfc6e813727d7e",
+      "subject": "S019",
+      "predicate": "提供证据",
+      "object": "K013",
+      "kind": "source_link",
+      "claim_id": "clm-b9dfc6e813727d7e"
+    },
+    {
+      "id": "L-clm-74c4592eb8684a8c",
+      "subject": "S005",
+      "predicate": "提供证据",
+      "object": "K014",
+      "kind": "source_link",
+      "claim_id": "clm-74c4592eb8684a8c"
+    },
+    {
+      "id": "L-clm-05a6fcd4cd061119",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K015",
+      "kind": "source_link",
+      "claim_id": "clm-05a6fcd4cd061119"
+    },
+    {
+      "id": "L-clm-f7a028c8cfb6000d",
+      "subject": "S035",
+      "predicate": "提供证据",
+      "object": "K016",
+      "kind": "source_link",
+      "claim_id": "clm-f7a028c8cfb6000d"
+    },
+    {
+      "id": "L-clm-f692ee5efe1d2d49",
+      "subject": "S030",
+      "predicate": "提供证据",
+      "object": "K017",
+      "kind": "source_link",
+      "claim_id": "clm-f692ee5efe1d2d49"
+    },
+    {
+      "id": "L-clm-fdfc0119725c7fc3",
+      "subject": "S004",
+      "predicate": "提供证据",
+      "object": "K018",
+      "kind": "source_link",
+      "claim_id": "clm-fdfc0119725c7fc3"
+    },
+    {
+      "id": "L-clm-6ba08787fbd1c6bb",
+      "subject": "S020",
+      "predicate": "提供证据",
+      "object": "K019",
+      "kind": "source_link",
+      "claim_id": "clm-6ba08787fbd1c6bb"
+    },
+    {
+      "id": "L-clm-02bf93caf51d6ae9",
+      "subject": "S028",
+      "predicate": "提供证据",
+      "object": "K020",
+      "kind": "source_link",
+      "claim_id": "clm-02bf93caf51d6ae9"
+    },
+    {
+      "id": "L-clm-51fd4c73314d918d",
+      "subject": "S007",
+      "predicate": "提供证据",
+      "object": "K021",
+      "kind": "source_link",
+      "claim_id": "clm-51fd4c73314d918d"
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-12ed6141f19e9a4c",
+      "ku_id": "K001",
+      "text": "工业革命在本章被解释为由能源、可应用发明与工厂生产系统共同推动，并促成大规模生产体系。",
+      "source_id": "S043",
+      "pdf_page": 2,
+      "evidence_id": "evd-001",
+      "fingerprint": "5edd976db81c544e973fed839142dcec9e8c87a63f11bef1d2aabffa384208db"
+    },
+    {
+      "id": "clm-52ea318e4a07269a",
+      "ku_id": "K002",
+      "text": "本章将艺术与手工艺运动的目标联系到工业文化条件下生活与工作的可选方案。",
+      "source_id": "S028",
+      "pdf_page": 31,
+      "evidence_id": "evd-002",
+      "fingerprint": "337706e9324143ab19ca2b2783a8cdd13d81c38016f8d5e3e376bed927ddcfe3"
+    },
+    {
+      "id": "clm-0f537e8a1c33d24b",
+      "ku_id": "K002",
+      "text": "本章转述拉斯金对机器取代技工和劳动分工侵蚀工匠自尊的批评。",
+      "source_id": "S028",
+      "pdf_page": 3,
+      "evidence_id": "evd-003",
+      "fingerprint": "3f95de5b44868b7da638d0dff322ca071bd05f316fd9bd484862419cf16e07de"
+    },
+    {
+      "id": "clm-ca637e02bf834fb8",
+      "ku_id": "K003",
+      "text": "本章指出“新艺术”涵盖的运动并未形成统一风格，具体形式从曲线植物装饰到几何方格均有。",
+      "source_id": "S030",
+      "pdf_page": 2,
+      "evidence_id": "evd-004",
+      "fingerprint": "fa97a23d91a9de2d996db7bd48dc58803ae9bb0a6d0f92c64a880d686d0d92a2"
+    },
+    {
+      "id": "clm-2f3542367b935650",
+      "ku_id": "K003",
+      "text": "本章记载，比利时组织“自由美学”成为英国艺术与手工艺设计的倡导者，并推动了比利时新艺术代表人物的作品。",
+      "source_id": "S030",
+      "pdf_page": 4,
+      "evidence_id": "evd-005",
+      "fingerprint": "73974eeabf3d46a86221ce3cd525b9826da95f25d703168e4dc7a7ea8888a893"
+    },
+    {
+      "id": "clm-a00b9f6004ef5342",
+      "ku_id": "K003",
+      "text": "本章把新艺术解释为追求当代性，同时指出这并不等于完全拒绝传统形式。",
+      "source_id": "S030",
+      "pdf_page": 2,
+      "evidence_id": "evd-006",
+      "fingerprint": "3b9f69f1df8f8c187fa382d5b8cd33d67b37f1d431d29d20ba016174ad231ec5"
+    },
+    {
+      "id": "clm-46fe4f6816c4ac37",
+      "ku_id": "K004",
+      "text": "本章记载德意志制造联盟内部围绕工业标准化与艺术个性的争论。",
+      "source_id": "S005",
+      "pdf_page": 3,
+      "evidence_id": "evd-007",
+      "fingerprint": "9cc352f18edf4ae31b23f9028ce903a9c6dd4b27f3f975b12a46d3a67dc0135c"
+    },
+    {
+      "id": "clm-78337fba83e0b5d8",
+      "ku_id": "K016",
+      "text": "本章将德国设计教育改革描述为建立设计师与企业合作的机构。",
+      "source_id": "S035",
+      "pdf_page": 2,
+      "evidence_id": "evd-008",
+      "fingerprint": "a86647a8ac7a32bce285f869ff6a3b570d32a222a4e4dda6de4305c6d50f31fa"
+    },
+    {
+      "id": "clm-431bb0dc4ec287dd",
+      "ku_id": "K005",
+      "text": "本章记载格罗皮乌斯于1919年领导魏玛包豪斯，并在工作室中安排艺术家与工艺导师共同参与教学。",
+      "source_id": "S005",
+      "pdf_page": 10,
+      "evidence_id": "evd-009",
+      "fingerprint": "8ce865bc2160c0254fd1a959e96cec1e25641afc77d36c2971bcaf669e0c6014"
+    },
+    {
+      "id": "clm-c8085ad303add6ba",
+      "ku_id": "K006",
+      "text": "本章记载构成主义者提出艺术家应进入生产，而非只在画架上作画。",
+      "source_id": "S004",
+      "pdf_page": 10,
+      "evidence_id": "evd-010",
+      "fingerprint": "ddf3dbeae725c55a71d4dfc959fd04e9dc80dfd8c8accb9c9569ef51b2a3d364"
+    },
+    {
+      "id": "clm-cb3f39ff530893e5",
+      "ku_id": "K007",
+      "text": "本章将电力、内燃机与交通技术变化同设计师职能重新定义联系起来。",
+      "source_id": "S035",
+      "pdf_page": 2,
+      "evidence_id": "evd-011",
+      "fingerprint": "b53f52b5a013275a9340a086eac4eb2e850c8c60b779cce468bcb75c41190d54"
+    },
+    {
+      "id": "clm-0d5bbc78ad7a3859",
+      "ku_id": "K008",
+      "text": "本章将美国流水线生产和泰勒式科学管理作为提高机械化生产效能的例子。",
+      "source_id": "S035",
+      "pdf_page": 2,
+      "evidence_id": "evd-012",
+      "fingerprint": "4e6b1c7d3c66ec3f1c88fc25bdca165c0fc557252c3d81547476ec7063971f44"
+    },
+    {
+      "id": "clm-9cdaf166631256af",
+      "ku_id": "K009",
+      "text": "本章指出科尔推动的英国设计院校课程以复制过去的典例为基础。",
+      "source_id": "S028",
+      "pdf_page": 2,
+      "evidence_id": "evd-013",
+      "fingerprint": "dde8a62cc21ef7ee76e9280b12ada7f2454d527235a9b3ac78a500425738b22b"
+    },
+    {
+      "id": "clm-9b106027e3ee5953",
+      "ku_id": "K010",
+      "text": "本章转述拉斯金认为劳动分工会把工作切碎并损害工匠自尊。",
+      "source_id": "S028",
+      "pdf_page": 3,
+      "evidence_id": "evd-014",
+      "fingerprint": "5a5fead83b6c7b10f1f2ee114463c7668534a66c9cbb15e861747058574b1a2e"
+    },
+    {
+      "id": "clm-661d3a9a0e7b6308",
+      "ku_id": "K011",
+      "text": "本章指出20世纪初强工业国的贸易中，原材料输出多于工业产品。",
+      "source_id": "S035",
+      "pdf_page": 2,
+      "evidence_id": "evd-015",
+      "fingerprint": "7feae27caab444a794967ca03b7d72fd664222e609ff291cb083d690e6f68cfd"
+    },
+    {
+      "id": "clm-aa53a249bdd75c2f",
+      "ku_id": "K012",
+      "text": "本章把中国工业化的开端置于清末，并指出1937年日本入侵后发展减缓。",
+      "source_id": "S019",
+      "pdf_page": 2,
+      "evidence_id": "evd-016",
+      "fingerprint": "8edaa0766fc1c27b1d23a8dd9c5de25e64d49ccb69be2e9ee0556063d7c6771e"
+    },
+    {
+      "id": "clm-b9dfc6e813727d7e",
+      "ku_id": "K013",
+      "text": "本章将通商口岸与《南京条约》后外国工业产品和本地手工业产品的竞争相联系。",
+      "source_id": "S019",
+      "pdf_page": 3,
+      "evidence_id": "evd-017",
+      "fingerprint": "8a56866aa9dbf7705afe003bf3ea3ffbe42f73a8f5be39e850dab4f1a3aaa060"
+    },
+    {
+      "id": "clm-74c4592eb8684a8c",
+      "ku_id": "K014",
+      "text": "本章记录制造联盟内部对标准化与工业生产中艺术个性如何兼顾的争论。",
+      "source_id": "S005",
+      "pdf_page": 3,
+      "evidence_id": "evd-018",
+      "fingerprint": "94147fbd44c7147d2653b501e75cefd940f72088fc4fb7b76857dc9ba8528020"
+    },
+    {
+      "id": "clm-05a6fcd4cd061119",
+      "ku_id": "K015",
+      "text": "本章记载亨利·科尔推动英国参与海外世界展览，并在国内组织相应展览。",
+      "source_id": "S028",
+      "pdf_page": 2,
+      "evidence_id": "evd-019",
+      "fingerprint": "a20148efe5cb4a2fc3769f9cbdf238c303a52f24a141232fe0c7a8c195ecbdb2"
+    },
+    {
+      "id": "clm-f7a028c8cfb6000d",
+      "ku_id": "K016",
+      "text": "本章把德国建立设计师与企业合作机构、推动艺术与工业结合视为其设计政策的重要变化。",
+      "source_id": "S035",
+      "pdf_page": 2,
+      "evidence_id": "evd-020",
+      "fingerprint": "b5ffb8afd83d21518c2f8a0676ca78b4932177e75fbc441e49a23cdb688f652a"
+    },
+    {
+      "id": "clm-f692ee5efe1d2d49",
+      "ku_id": "K017",
+      "text": "本章将新艺术与原创性、对当代生活的回应及文化现代性相联系。",
+      "source_id": "S030",
+      "pdf_page": 2,
+      "evidence_id": "evd-021",
+      "fingerprint": "5b278e3512c58663c7dfa89a8f3a9fbd3dac5a66485aa554f22836db771a3334"
+    },
+    {
+      "id": "clm-fdfc0119725c7fc3",
+      "ku_id": "K018",
+      "text": "本章记载苏联艺术部门曾以发展艺术家从事工业设计为目标，并组织艺术与生产讨论。",
+      "source_id": "S004",
+      "pdf_page": 10,
+      "evidence_id": "evd-022",
+      "fingerprint": "c343c8ff0e499447fa0fc4243e5b4c39541f2a871904c361504a60f1e7a8a38d"
+    },
+    {
+      "id": "clm-6ba08787fbd1c6bb",
+      "ku_id": "K019",
+      "text": "本章把日本设计置于跨区域贸易、工业化与本土文化转型背景中讨论。",
+      "source_id": "S020",
+      "pdf_page": 2,
+      "evidence_id": "evd-023",
+      "fingerprint": "9b9499c7ca0b8418bc5b69dcb3aecaf7120874a53e74808a223066f92596ed28"
+    },
+    {
+      "id": "clm-02bf93caf51d6ae9",
+      "ku_id": "K020",
+      "text": "本章以手工劳动、材料诚实及工匠判断作为艺术与手工艺论述的重要内容。",
+      "source_id": "S028",
+      "pdf_page": 2,
+      "evidence_id": "evd-024",
+      "fingerprint": "970a41222eff23a51c02b08e3e95a87f0147432bac5c46cc53f598db8accdb7e"
+    },
+    {
+      "id": "clm-51fd4c73314d918d",
+      "ku_id": "K021",
+      "text": "本章记载英国营销管理局运用海报、广播、展览和电影等媒介开展宣传。",
+      "source_id": "S007",
+      "pdf_page": 2,
+      "evidence_id": "evd-025",
+      "fingerprint": "a1a7596cc1c50d3d353c383b060506d2ee20382102a3f701921753d084713d05"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "evd-001",
+      "ku_id": "K001",
+      "field": "来源主张",
+      "source_id": "S043",
+      "source_span": "PDF第2页",
+      "original_quote": "171 \n-起源于英国\n\"工业革命\" 一词的广泛应用源自历史学家 \n阿诺尔德，汤因比(Arnold Toynbee) o工业革 \n命对于大规模生产体系的建成发挥了重要作用， \n而这种生产体系最终传向了世界各地。在新能 \n源、可工业化应用的发明以及工厂生产系统的共 \n同作用下，工业革命发源于英国，从1760年延 \n续至大约1830年。亚布拉罕•达比(Abraham \nDarby)首次在高炉中使用焦炭提炼铁矿石、煤 \n炭生产以及詹姆斯•瓦特(James Watt)的蒸汽 \n机发明是其间的关键事件。\n1709年，什罗普郡煤溪谷(Coalbrookdale) \n的英国铁匠达比( 1678-1717年)成功地从烧\n图8Q1:珍妮纺纱机，1764年。\n版权信息：Image Asset Management Ltd./Alamy\n红的炭中制得焦炭，从而使得钢铁生产变得成本 \n更低且效率更高。这最终使得桥梁、车皮和机器 \n等对工业化进程至关重要的设施能够大量使用钢 \n铁材料进行修建。蒸汽机的发明是为了能从煤矿 \n中排出水，以满足对焦炭不断增长的需求。\n作为一名铁匠和五金商，托马斯•纽克曼 \n(Thomas Newcomen, 1663—1729 年)发明了一 \n种原始的抽水机，之后经詹姆斯•瓦特( 1736— \n1819年)改良成为一种性能更好的机器，并 \n在与企业家马修•博尔顿(Mathew Boulton, \n1728-1809年)合作下成功将其推向市场。瓦 \n特蒸汽机性能的稳步提升催生了许多新工厂，如 \n面粉厂、铁器加工厂以及棉纺织厂，而棉纺织正 \n172\n是英国工业革命前的主要工业。\n1760年左右，数个新发明引发了生产力的 \n一次巨大飞跃。首先是詹姆斯，哈格里夫斯(James \nHargreave, 1720—1778 年)1764 年发明的珍妮 \n纺纱机，其意义不仅在于在转轮上添加几根纺锤， \n更在于它不需要机械动力就能够让一个工人完成 \n之前数个工人的工作(图8.01 )。理查德•阿克 \n莱特(Richard Arkwright, 1732—1792 年)发明 \n的依靠水力驱动的水力纺纱机更为高效。据推测， \n阿克莱特很可能不是纺织机械的发明人，但从应 \n用推广上来说他是最成功的。通过经营数个纺织 \n工厂来供应各种纺织制品，他在纺织行业占据了 \n龙头地位。到了 1787年，瓦特和博尔顿的蒸汽 \n机开始为棉纺织厂提供动力。诗人威廉•布莱克 \n(William Blake)对于新式蒸汽动力和应用该技 \n术的工厂持怀疑态度，他在《新耶路撒冷》(7融 \nNew Jerusalem)中写道，\"黑暗的磨坊\"正在 \n改变“英国绿色怡人的国土”。\n工厂体系并不完全是工业革命的首创，但是\n第8章 欧洲与美国的工业革命(1750-1830 )\n190",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-002",
+      "ku_id": "K002",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第31页",
+      "original_quote": "他发挥了主要作用，这无疑是因为他在英国学习 \n期间所受到的强烈影响。\n256\n■参考文献\n文献综述\n尼古拉斯•佩夫斯纳(Nikolaus Pevsner)在 \n他1936年影响深远的回顾《现代运动的先驱： \n从威廉•莫里斯到瓦尔特•格罗皮乌斯》(Pioneers \nof the Modern Movement from William Morris to \nWalter Gropius )一书中，呼吁关注作为现代欧洲 \n建筑和设计先驱的威廉，莫里斯e从此之后，没 \n有什么关于\"艺术与手工艺运动\"的著述，一直 \n到20世纪70年代和80年代早期出现大量专著。 \n最为重要的书有基里安•内勒(GilHan Naylor) \n的《艺术与手工艺运动：关于它的起源、理想 \n和对于设计理论的影响的研究》(The Arts and \nCrafts Movement: A Study of Its Sources, Ideals, \nand Influence on Design Theory )、伊莎贝拉•安 \n斯康(Isabelle Anscombe )和柴洛特，格里 \n(Charlotte Gere)的《英国和美国的艺术与手工艺》 \n(Arts and Crafts in Britain and America )、莱昂 \n内尔，兰伯恩(Lionel Lambourne )的《乌托邦 \n手工艺：从科茨沃尔德到芝加哥的艺术与手工艺 \n运动》(Utopian Craftsmen: The Arts and Crafts \nMovement from the Cotswolds to Chicago )、 安 \n瑟，卡伦(Anthea Callen)的《艺术与手工艺运 \n动中的女艺术家：1870—1914》(Women Artists \nof the Arts & Crafts Movement: 1870—1914 )。彼 \n得■斯坦斯基(Peter Stansky)的《世界再设计： \n威廉•莫里斯，19世纪80年代，以及艺术与手\n工艺》(Redesigning the World: William Morris, \nthel880s, and the Arts and Crafts )着重于呈现莫 \n里斯在一个有限时期里的作品；伊丽莎白*卡明 \n斯(Elizabeth Cummings )和温迪・卡普兰(Wendy \nKaplan)的《艺术与手工艺运动》是在更新了更 \n早材料基础上的简要回顾。在该书之后是温迪，卡 \n普兰2004年在洛杉矶艺术博物馆策划的展览以 \n及相伴随的文集《欧洲和美国的艺术与手工艺 \n运动》(The Arts and Crafts Movement in Europe \nand America )。在洛杉矶展之前有另一个在维 \n多利亚与阿尔伯特博物馆的《威廉•莫里斯展》。 \n琳达•佩里(Linda Parry)为该展览编辑了一份 \n有着许多学术文章的文集。伊丽莎白•阿斯琳 \n(Elizabeth Aslin )的《唯美主义运动：新艺术 \n风格的序曲》(The Aesthetic Movement: Prelude \nto Art Nouveau )仍然是有关于\"艺术运动\"的 \n很有价值的资料，而莫文•利维的《自由风格： \n典范年代 —\n1898—1910》(Liberty Style: The \nClassic Years, 1898—1910 )对于那个百货公司运 \n行的方式给出了可靠解释。\n有很多关于个人的专著，包括沃尔夫冈•坎 \n普(Wolfgang Kemp )的《眼睛的渴望：约翰•拉 \n斯金的生活和工作》(The Desire of My Eyes: \nThe Life and Work of John Ruskin )、杰克•林 \n德斯(Jack Lindsay )的《威廉•莫里斯传记》\n(William Morris: A Biography)、雷•瓦特金森 \n(Ray Watkinson)的《作为设计师的威廉•莫 \n里斯》(William Morris as Designer )、伊莎贝\n279\n世界设计史1",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-003",
+      "ku_id": "K002",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第3页",
+      "original_quote": "认为正是这些赋予他们的作品以个性。\n2.永远不要为自身利益而追求一种精确的结\n在认同克莱尔对于机械批评的基础上，拉斯 \n金批评那些看起来过于完美的建筑和室内，他认 \n为这样的完美抑制了人类精神中的不确定性，这 \n种不确定性如果呈现为一种较粗糙的结果可能更 \n好。他同样关注自身工作过程中快乐的衰减以及 \n对于财富的质疑，将其等同于人类自由的不健康\n2K 的缺失。“机器取代技工是一种真正的堕落”， \n他写道，\"它远远超过了同时代的其他任何罪恶， \n正将这个国家各地的大众带人到徒劳、没有条理、 \n破坏性的斗争中，而对于斗争所争取的自由，他 \n们对自己都无法解释其本质。\"\n拉斯金间接地批评了亚当♦史密斯(Adam \nSmith),亚当在《国富论》(The Wealth os \nNations, 1776年)中以一家扣针厂中的劳动分工 \n为例揭示了工厂系统的优点。与密尔(Mill)相 \n反，拉斯金在“哥特艺术的本质”(The Nature \nofGothic)中认为，劳动分工侵害了人类的自尊。\n\"人被划分为细小的部^^—\n被打碎为生活的片 \n段和碎屑；以至于一个人身上所剩余的所有才智 \n碎片已经不足以制作一个扣针或一个钉子，而只 \n能在制作一个扣针针尖或者一个钉子头中耗尽自 \n身。\"就像克莱尔一样，拉斯金认识到了英国在 \n生产各种物品中所具有的力量，“但是\"，他补 \n充道，\"去点亮、去强化、去精炼，或者去塑造 \n一种唯一的生活精神，而永远不要进入我们对优 \n势的算计之中。”\n“哥特艺术的本质”中最为人再三引用的段 \n落是拉斯金对创造富有价值的产品和提高劳动力 \n所描述的三条规则：\n1 .永远不要鼓励制作没有任何必要性的任何 \n物品，这类物品没有什么创造性值得分享。\n果，除非为了一些实际或者崇高的结果。\n3.永远不要鼓励任何形式的模仿或复制，除 \n非是作为出于保存伟大作品目的的记录。\n拉斯金既不是建筑师也不是工匠，他不得不 \n去寻找那些他所认可的、受其准则所启发的他人 \n作品作为例子。在1851至1854年间，他支持一 \n群自称为\"拉斐尔前派兄弟会\"(Pre-Raphaelite \nBrotherhood )的画家，因为他们受到了 15世纪 \n和16世纪意大利艺术的启发。因为反对皇家学 \n院的生硬绘画，所以他们在所推崇的中世纪主题 \n中寻找对生活更富有浪漫和精神视角的描绘。 \n在这群人中，但丁 •迦百利.罗塞蒂(Dante \nGabriel Rosetti, 1828—1882 年)、福特•马多克 \n斯•布朗(Ford Maddox Brown, 1821—1893 年) \n后来积极地与设计师威廉•莫里斯和他的朋友爱 \n德华♦伯恩•琼斯(Edward Burne-Jones, 1833— \n1898年)进行联系。琼斯是一个非常有天赋的 \n画家，他在自己的绘画以及与莫里斯合作的很多 \n项目中都采用\"拉斐尔前派\"的中世纪主题。\n1854年，拉斯金在伦敦东区的\"伦敦工人 \n学院”(Working Men's College)里开始实施他 \n想要做一名教师的人生理想。这个学院在那一 \n年刚刚由\"基督教社会主义运动\"(Christian \nSocialist movement)中的杰出人物弗里德里克•丹 \n尼森•莫里斯(F. D. Maurice, 1805—1872 年) \n创立。这所拉斯金在这里教授制图与设计的学院 \n令人联想起之前已经在英格兰和美国组建起来的 \n技工学院(Mechanics' Institutes )。工人学院的 \n目的是为工人提供一种比他们在工厂所能接受到 \n的更深层次的知识。这需要通过包括制图、历 \n史、科学和艺术方面的一系列课程来实现。拉\n251\n世界设计史1",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-004",
+      "ku_id": "K003",
+      "field": "来源主张",
+      "source_id": "S030",
+      "source_span": "PDF第2页",
+      "original_quote": "289 \n-简介\n在19世纪晚期涌现出来的，遍及欧洲的以 \n赋予装饰艺术新生命为目的的各种不同运动经 \n常被放在常见的标题--“新艺术运动\"(Art \nNouveau)下进行认识。该名词首次获得广泛 \n传播是在1895年，当时，德国艺术品商人希格 \n弗里德•宾(Siegfried Bing)将它作为他在巴 \n黎的一家门店的名字，他在这里出售绘画、雕 \n塑、家具和其他装饰品。然而，更早的使用是 \n在1884年，比利时艺术推动者奥克特瓦•慕斯 \n(Octave Maus )和其他合作者将他们自己称作 \n\"Art Nouveau\"的追随者，这个词汇在这里只 \n是被理解为一种新的艺术。\n与许多学者和批评家的主张相反，在欧洲和 \n孤立的美国，引发一种新艺术的动力从来没有形 \n成一种统一的风格。具体地说，这些作品包含了 \n从比利时建筑师维克多•霍塔(Victor Horta) \n的塔赛尔饭店(Tassel House)上扭曲的铁制植 \n物卷须到苏格兰建筑师查尔斯•雷尼•麦金托什 \n(Charles Rennie Mackintosh )椅子上整洁的方 \n格子。虽然一些艺术家和设计师相当国际化，他 \n们对于彼此的作品都有着很深的认识，其他人则 \n更多地以当地环境为主，他们从没有把自己看作 \n是一场更大运动的一部分。\n然而，他们共同具备的是对于一种成为自己\n时代主宰而不是传统的传送者的渴求。这并不 \n意味着对于传统形式和风格的完全拒绝，它暗 \n示着一种对于现状而不是过往的承诺。因此， \n19世纪晚期的新艺术是一种文化现代性的早 \n期表现。法国诗人查尔斯•波德莱尔(Charles \nBaudelaire )在其1863年颇有影响的文章《现代 \n时期的画家》(The Painter of Modern Life )中 \n通过论证美也是特定环境下的一种产物，可以从 \n“时代、时装、道德和品位\"中得出，以此挑 \n战了传统美学把美看成不朽的观念。波德莱尔 \n是最早的几个为当代艺术品辩护的批评家之一， \n这是很有价值的，他认为美学不过是当代生活的 \n产物。\n除了对当代性的反映外，文化现代性的第二 \n个特征是作为美术或者是装饰艺术基础的主观性 \n的产生。因此，艺术家的身份不只是由他或者她 \n根据所接受的风格生产绘画、家具或瓷器过程中 \n的技术所证实的，还包括对某种东西的原创能 \n力。艺术的主观性因此而与原创性联系起来，它 \n意味着对过去表现的接弃。如法国小说家司汤达 \n(Stendhal),他关于现代性的思考比波德莱尔 \n早了几十年，他注意到，想要转变现代一些艺术 \n家已有的对美学的观念，可能要冒着震惊公众的 \n风险。他们所创造出来的艺术、文学或装饰品是 \n过去的经验所没有准备好去理解的。\n始于19世纪80年代的象征主义运动突出了 \n作为艺术基础的内心体验。这也是对于主观性强 \n调的一个结果。象征主义对艺术和文学的反应 \n描绘了世界的可观察到的现象，如艺术史家罗 \n伯特•哥德瓦尔特(Robert Goldwater)对它的 \n特征所归纳的，象征主义来自于表达“内心不可 \n见世界\"的冲动。象征主义画家如奥迪隆-雷东\n第12章 新艺术和装饰的冲动(1890—1914)\n318",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-005",
+      "ku_id": "K003",
+      "field": "来源主张",
+      "source_id": "S030",
+      "source_span": "PDF第4页",
+      "original_quote": "术对生活各个层面的渗透，就像威廉。莫里斯所 \n做的那样。麦斯成为一个新艺术家组织\"二十人\" \n(Societe les Vingt,也被称作 Les Vingt)的秘书， \n该组织由20位艺术家组成，他们将自己的作品 \n与著名象征主义艺术家和国外后印象派艺术家如 \n勒东(Redon )、修拉(Seurat)、图鲁斯•劳 \n特累克(Toulouse-Lautrec )、塞尚(Cezanne ) \n和凡-高(Van Gogh)的作品一起展示。1888 \n年，亨利•凡•德，维尔德(Henry van de Velde, \n1863-1957年)加入了这个团体。他最初是画家， \n291 \n后来致力于建筑和应用艺术，随后，他们也开始\n展览应用艺术。在他职业生涯的早期，同其他比 \n利时人一样，凡•德•维尔德对艺术与手工艺运 \n动特别感兴趣。由于社会主义运动的强大力量， \n它在那里有一种特殊诉求，该诉求吸引了很多中 \n产阶级知识分子，他们想把自己的政治信仰与恢 \n复美术和应用艺术的一种比利时的新动力联系 \n起来。\n到1894年，当\"二十人\"转变为一个新组 \n织\"自由美学” (La Libre Esthetique )的时候, \n它已成为一个英国艺术与手工艺设计的强力倡导 \n者，也是凡•德•罗、古斯塔夫•色瑞-博威(Gustave \nSerrurier-Bovy, 1858—1910 年)和维克多•霍塔 \n(1861-1947年)作品的推动者，他们是比利 \n时新艺术的领导人物。\"自由美学\"加强了 “二十 \n人”对应用艺术的强调，举办了一系列以一种英 \n国想象为基础，主张乡村风格画面里的家庭生活 \n的展览。\n在1884年的一次对英国的访问中，建筑师 \n与家具设计师瑟瑞•博威对拉斯金的哲学和莫里 \n斯的作品产生了深刻印象。回到比利时后，他在 \n列日(Li电e)开了一家商店，出售来自伦敦的\n自由行会的产品，尤其是瓷器和纺织品，还有其 \n他物品。到19世纪90年代早期，他已在列日建 \n立起自己的家具工作室，生产成套的英国风格家 \n具。在1894年的第一次\"自由美学\"展上，瑟 \n瑞•博威展出了一项全套家具，在该研究中所有 \n的家具构成为一套或一个整体。在下一年里，在 \n“自由美学”展中所展出的\"工匠之家\"(Chambre \nd'Artisan)表现出了更多他最初忠于英国乡村风 \n格的证据，这尤其表现在天花板横梁、墙壁上的 \n花纹饰带，以及房子拐角处的壁炉上。\n艺术应该是日常生活的一部分的观念是展览 \n构想的一部分，也是比利时接受一种新美学的基 \n础，瑟瑞•博威注意到只有新艺术对所有阶层都 \n开放，新艺术才可以开花结果。在这次展览十年 \n之后，为劳动者而设计对他而言依然很重要，引 \n导他在1905年创造了一个劳动者家庭的模型。\n起初，作为比利时最强有力的艺术与手工艺 \n美学传播者，瑟瑞-博威还是涵盖面更为广泛的 \n展览\"艺术品”(L'Oeuvre Artistique )的组织者, \n该展览1895年在列日开幕，展现了比利时精英 \n对欧洲现代艺术的国际性态度。展览展出的主要 \n装饰艺术是比利时、法国、荷兰和英国艺术家的 \n作品，包括插图版书籍、海报、壁纸、陶器、金 \n属器和建筑项目。虽然瑟瑞-博威对艺术与手工 \n艺运动心怀歉疚，但到1896年时，他宣称已经 \n从运动的形式影响中解放了出来，当然他继续为 \n劳动阶级设计家具。他还引入了一些原创性的形 \n式创新，尤其是在对边柜及相关物品的设计中， \n有意识地融入不对称的运用，比如他在一个单个 \n设计中将家具的几个部分组合起来。\n更具国际知名度的设计师是比利时建筑师维 \n克多•霍塔(Victor Horta, 1861—1947 年)。他\n第12章 新艺术和装饰的冲动(1890-1914)\n320",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-006",
+      "ku_id": "K003",
+      "field": "来源主张",
+      "source_id": "S030",
+      "source_span": "PDF第2页",
+      "original_quote": "289 \n-简介\n在19世纪晚期涌现出来的，遍及欧洲的以 \n赋予装饰艺术新生命为目的的各种不同运动经 \n常被放在常见的标题--“新艺术运动\"(Art \nNouveau)下进行认识。该名词首次获得广泛 \n传播是在1895年，当时，德国艺术品商人希格 \n弗里德•宾(Siegfried Bing)将它作为他在巴 \n黎的一家门店的名字，他在这里出售绘画、雕 \n塑、家具和其他装饰品。然而，更早的使用是 \n在1884年，比利时艺术推动者奥克特瓦•慕斯 \n(Octave Maus )和其他合作者将他们自己称作 \n\"Art Nouveau\"的追随者，这个词汇在这里只 \n是被理解为一种新的艺术。\n与许多学者和批评家的主张相反，在欧洲和 \n孤立的美国，引发一种新艺术的动力从来没有形 \n成一种统一的风格。具体地说，这些作品包含了 \n从比利时建筑师维克多•霍塔(Victor Horta) \n的塔赛尔饭店(Tassel House)上扭曲的铁制植 \n物卷须到苏格兰建筑师查尔斯•雷尼•麦金托什 \n(Charles Rennie Mackintosh )椅子上整洁的方 \n格子。虽然一些艺术家和设计师相当国际化，他 \n们对于彼此的作品都有着很深的认识，其他人则 \n更多地以当地环境为主，他们从没有把自己看作 \n是一场更大运动的一部分。\n然而，他们共同具备的是对于一种成为自己\n时代主宰而不是传统的传送者的渴求。这并不 \n意味着对于传统形式和风格的完全拒绝，它暗 \n示着一种对于现状而不是过往的承诺。因此， \n19世纪晚期的新艺术是一种文化现代性的早 \n期表现。法国诗人查尔斯•波德莱尔(Charles \nBaudelaire )在其1863年颇有影响的文章《现代 \n时期的画家》(The Painter of Modern Life )中 \n通过论证美也是特定环境下的一种产物，可以从 \n“时代、时装、道德和品位\"中得出，以此挑 \n战了传统美学把美看成不朽的观念。波德莱尔 \n是最早的几个为当代艺术品辩护的批评家之一， \n这是很有价值的，他认为美学不过是当代生活的 \n产物。\n除了对当代性的反映外，文化现代性的第二 \n个特征是作为美术或者是装饰艺术基础的主观性 \n的产生。因此，艺术家的身份不只是由他或者她 \n根据所接受的风格生产绘画、家具或瓷器过程中 \n的技术所证实的，还包括对某种东西的原创能 \n力。艺术的主观性因此而与原创性联系起来，它 \n意味着对过去表现的接弃。如法国小说家司汤达 \n(Stendhal),他关于现代性的思考比波德莱尔 \n早了几十年，他注意到，想要转变现代一些艺术 \n家已有的对美学的观念，可能要冒着震惊公众的 \n风险。他们所创造出来的艺术、文学或装饰品是 \n过去的经验所没有准备好去理解的。\n始于19世纪80年代的象征主义运动突出了 \n作为艺术基础的内心体验。这也是对于主观性强 \n调的一个结果。象征主义对艺术和文学的反应 \n描绘了世界的可观察到的现象，如艺术史家罗 \n伯特•哥德瓦尔特(Robert Goldwater)对它的 \n特征所归纳的，象征主义来自于表达“内心不可 \n见世界\"的冲动。象征主义画家如奥迪隆-雷东\n第12章 新艺术和装饰的冲动(1890—1914)\n318",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-007",
+      "ku_id": "K004",
+      "field": "来源主张",
+      "source_id": "S005",
+      "source_span": "PDF第3页",
+      "original_quote": "的水平。1929年，美国股票市场崩盘也影响到 \n了德国，然而，召回借款和重建经济新时代的结 \n果却是政治上的一片混乱。国家社会党，或是被 \n称为纳粹党的派别在充满痛苦、失望与愤懑的大 \n环境中获得了更多的权力。希特勒，这个民主政 \n权最大的竞争对手，在1933年1月30日成为共 \n和国的首脑。\n•制造联盟，艺术委员会和十一 \n月学社\n在一战中的失败使德国的海外商贸事业受到 \n了挫折。这一境况不仅是因为一战毁坏了德国的 \n工业生产，还因为这些民族性产品在海外市场上 \n原本并不受欢迎。在1914年的科隆博览会上， \n德意志制造联盟成员赫尔曼•穆特休斯(Herman \nMuthesius)与声称在工业生产中依然应当保持 \n艺术个性的亨利•凡•德，威尔德(Henry Van \nde Velde )就标准化问题展开了一场激烈的争论。 \n这场争论因战争而中止，但其作用却在于强化了 \n德国工业的机械化进程，从而也为那些手工生产 \n的支持者提供了新的发展契机。\n制造联盟在战后重建时，其中的一部分成员 \n也开始倾向于手工生产方式。1919年9月的联 \n盟会议之后，时任联盟主席的建筑师汉斯，波尔 \n兹格(HansPolzig, 1869—1936 )在一次主题演 \n讲中明确指出了工业生产与手工艺术之间的区 \n别。波尔兹格将工业生产视作无情的逐利者，而 \n艺术与手工则被视为自身价值的坚守者。他认为， \n只有艺术家与手工业者才能够制造出具有真正价 \n值的物品。虽然波尔兹格的演讲获得了一定的认 \n同，但更多的联盟成员却依然对他讨论工业生产\n与手工业的目的质疑。在这些反对者中，主张优 \n质设计的机械制造生产商罗伯特•博世(Robert \nBosch, 1861-1942 )对于波尔兹格认为机械生产 \n不具有艺术性，且其较之于艺术和建筑呈现出明 \n显劣势的言论极为愤慨。\n波尔兹格将工业设计认定为无情的资本主义 \n产物，也解释了战后大量左翼文化团体出现的原 \n因，如左翼艺术与建筑家团体艺术委员会和激进 \n艺术组织十一月学社(十一月组织)，他们对工 \n业设计无比反感，并试图营造出一个具有前工业 \n社会时期特征的理想世界。\n沃尔特•格罗皮乌斯(WalterGropius, 1883— \n1969)是工作者协会主旨的忠实拥护者，他在 \n1919年4月成为包豪斯的校长，同时也是德意 \n志制造联盟的成员，有关于他的设计思想研究是 \n一项十分有趣的课题。战前，格罗皮乌斯曾短暂 \n地任职于彼得♦贝伦斯(Peter Behrens )工作室， \n在这里，他为通用电气公司(AEG)进行设计指 \n导，并为柯尼斯堡(Konigsberg)铁路工厂设计 \n过机车车身与卧铺车厢的内饰。他还与阿道夫，迈 \n耶(Adolf Meyer) 一起设计了德国最早的玻璃 \n幕墙建筑--法格斯鞋植厂。由于格罗皮乌斯从 \n未解释过他最终为何从一位深谙工业设计规律的 \n艺术家和建筑师，转变为前工业社会形态手工业 \n劳作模式的拥护者，因此，我们只能对个中缘由 \n进行猜测。作为工作者协会的成员，格罗皮乌斯 \n或许是深感于战争所造成的巨大破坏力，从而希 \n望能够通过复兴手工业的方式来摆脱工业社会带 \n来的窒息感，以此重现具有高尚道德情操的手工 \n业社会环境。格罗皮乌斯将艺术工作者协会的重 \n要理念融合成为了包豪斯宣言，他要求所有的手 \n工业都应当被置于大建筑的体系下。\n055\n世界设计史2",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-008",
+      "ku_id": "K016",
+      "field": "来源主张",
+      "source_id": "S035",
+      "source_span": "PDF第2页",
+      "original_quote": "481，简介\n19世纪末，很多国家出现新现代视觉语言 \n的现象表明，工业化远比它实际的影响要更深远。 \n事实上，20世纪初期的工业生产及国际贸易被 \n英国、法国、美国及德国等极少数几个国家所掌 \n控，这些国家在1900年之前的几十年间就一直 \n主宰着全球经济。即便如此，在这些国家与他国 \n的贸易往来中，原材料远远多于工业产品。这说 \n明了哪怕在工业最为发达的国家，制造业依然处 \n于萌芽阶段\n电力能源的广泛使用以及内燃机的发明促使 \n人类世界迎来了新一轮的技术变革。这两项技术 \n为汽车和飞机制造奠定了基础。1900年，随着 \n高压交流电的供电技术出现并投入使用，电力被 \n工业制造广泛利用。公共交通开始电力化；利用小 \n型电机制造出一系列的新型电器满足了人们生活 \n和工作的多种需求，包括制冷、制热、烹饪、清 \n扫；当然，还有照明，街上亮起了电灯。但是标 \n准化问题依然需要注意，以便不同的家电在不同 \n的系统中都能够传递电流。\n在20世纪，人们见证了交通方式的变革。 \n如果说19世纪时人们的出行主要靠铁路和自行 \n车，而进入20世纪，我们则转而依靠汽车，汽 \n车令个人出行的灵活性大大提升。与此同时，飞 \n机的出现使我们能够轻松地完成长途旅行。由此\n象征工业革命的蒸汽时代，从此宣告结束。\n这些新技术为设计师带来更多可能性的同时 \n也伴随着挑战，设计师的职能被重新定义。虽然 \n自大不列颠在19世纪30年代建立设计学院以来， \n设计对于产品质量的重要性被广泛认可，但还没 \n有任何一个国家把设计和新兴的机械文化完全 \n联系起来。小公司极为看重克里斯托弗•德莱赛\n(Christopher Dresser )这样的设计师，而大公司 \n则更多的依靠发明家、机械师以及工程师这样的 \n技术人员。随着1907年德意志制造联盟的成立， \n德国成为世界上第一个把设计师和工艺制作者联 \n合起来的国家。比如在平面设计中，德国认可了 \n商业艺术在工业中的价值，并创立了诸如《海报》\n(DasPlakat)等杂志来推动其应用。\n当19世纪众多国家追随英国去创办设计学 \n校培养设计师，建立博物馆来提升民众对设计的 \n认知感时，20世纪伊始的德国率先变革了它的 \n工艺美术教育，建立了可供设计师与企业紧密合 \n作的机构，并提出了具有前瞻性的观点：设计对 \n于一个国家异军突起有一定的重要性。\n美国在制造业上依旧处在世界的领先地位， \n02\n尤其体现在流水线作业。它开创了一些理念， \n调整人工劳动力的输出以提高机械化生产的效 \n能，如弗雷德里克，温斯洛•泰勒(Frederick \nWinslow Taylor)的\"科学管理\"。无独有偶， \n在广告领域，不同于以往单纯的审美至上，理论 \n学者沃尔特•迪尔•斯科特(Walter Dill Scott) \n等人奠定了广告说服力的心理学基础。因此，其 \n他工业国家及工业化的国家纷纷学习美国的高效 \n生产和运营方式，同时又效仿德国将艺术与工业 \n相结合，为生产出审美和功能兼备的产品。\n第17章 欧美现代设计(1900-1917)\n528",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-009",
+      "ku_id": "K005",
+      "field": "来源主张",
+      "source_id": "S005",
+      "source_span": "PDF第10页",
+      "original_quote": "成果。\n•魏玛时期的包豪斯\n1919年年初，当沃尔特•格罗皮乌斯仍然 \n活跃于艺术工作者协会和德意志制造联盟时，他 \n已是魏玛包豪斯的校长了。此时的包豪斯沿用亨 \n利•凡-德•维尔德为魏玛工艺美术学校设计的 \n校舍及部分教员，虽然包豪斯与德国的其他工艺 \n美术院校一样继续使用着工作室授课模式，但格 \n罗皮乌斯在每一个工作室中都配备了一位艺术家 \n或“形式导师”，他们就如同手工艺人或\"工作 \n室导师” 一般，这样，艺术家这个全新的角色就 \n加 被引入到了设计的过程中来。在这里，格罗皮乌 \n斯更为重视工作室的手工艺性质，而非如同工作 \n者协会中曾经流行的观点那样关注大机器生产中 \n的设计问题，这一点也与制造联盟中部分人的信 \n仰一致。由于格罗皮乌斯更多地借鉴了工作者协 \n会的理念而非制造联盟的设计哲学，因此，他试 \n图为师生们营造出一个为新世界生产手工产品的 \n理想氛围。\n在包豪斯成立宣言中，他展现了自己的乌托 \n邦理想。绘有社会主义大教堂的宣言封面是由包 \n豪斯教员里奥奈尔，法宁格(Lyonel Feininger, \n1871—1956)创作的木刻版画(图21.07)o\n在格罗皮乌斯看来，这座遵循着共同目的而 \n建的大教堂，是由不同的手工业门类汇聚到一 \n起后所呈现出来的伟大建筑奇迹。为了培养一 \n个具有创造力的群体，他试图打破艺术与手工 \n艺之间的界限，并通过取消职称来减弱教授头 \n上的光环。1922年，由奥斯卡•施莱默(Oskar \nSchlemmer)创作的环绕着学校名称的人物侧面\n图21.07:里奥奈尔•法宁格，《包豪斯宣言》，插图， \n1919 年。\n版权信息：Beinecke Rare Book and Manuscript Library, Yale \nUniversity. © DACS 2014.\n头像成为包豪斯的校徽，并沿用至最终闭校(图 \n21.08)o\n基础课是包豪斯教程中至关重要的一个环 \n节，它为学生们进入专业工作室打下了基础， \n瑞士艺术家约翰内斯，伊顿(Johannes Itten, \n1888-1967)被格罗皮乌斯聘请来担任这门课程 \n的教学工作，他对于孩子们如何表现艺术能力有 \n着强烈的兴趣。伊顿培养每一个学生的创造性， \n通过培养学生自觉性、强化观察与分析能力的训 \n练塑造出完人。\n贯穿有无数练习的基础课程是伊顿对比理论 \n的中心，学生们根据不同的纹理雕刻木板，探讨\n第21章 魏玛德国(1918—1933)\n062",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-010",
+      "ku_id": "K006",
+      "field": "来源主张",
+      "source_id": "S004",
+      "source_span": "PDF第10页",
+      "original_quote": "•艺术部、人民教育委员会\n人民教育委员会(Narkompros)是布尔什维 \n克掌权后不久就设立的部门之一。为了完成广 \n泛的教育任务，委员会设立了艺术部。该部的 \n责任包括组织各种美术展会，设立新博物馆并且 \n推行应用艺术。它的分部之一负责设计了 1200 \n多张革命纪念日海报和组织了近2000场扫盲活 \n动。奥尔加♦罗扎诺瓦(Olga Rozanova, 1886- \n1981)领导艺术与生产分部(Art and Production \nSubsection),她之前与俄国未来主义关系密切。 \n后来成为构成主义运动中心人物的亚历山大•罗 \n德琴科(Alexander Rodchenko, 1891—1956)曾 \n协助她的工作。他们的成就之一就是重建了某 \n些在内战期间停止运转的工艺车间并开设了一 \n些新车间。另一个成就是组织召开了 1919年的 \n第一届全俄艺术与生产会议(FirstAll-Russian \nConference on Art and Production)。\n艺术部的主要目标是制定一项发展战略，来 \n让艺术家从事工业设计。这一问题从1907年德 \n意志制造同盟(DeutscherWerkbund)成立初期 \n就成为被关注的核心，与德国相比，在俄国关于 \n该问题的探讨却很少。1905年，P. S.斯特拉 \n霍夫(P. S. Strakhov,生卒不详)在圣彼得堡的 \n《技术与生活之美》(Technology and the Beauty \nos Life)演讲稿中提出了这一问题。后来他出版 \n了一本详尽论述该问题的书，名为《技术的美学 \n任务》(The Aesthetic Tasks of Technology ),在 \n书中他提出画家应该接受更多的技术训练，而工 \n程师需要进一步加深对美学的学习。\n内战期间，俄国工厂有的因承受不了从私 \n人所有制转型到计划经济体制的压力而衰败，\n有的工厂被红军征用来生产军用物品。然而， \n艺术部的理论家，特别是奥希普•布里克(Osip \nBrik, 1888—1937 ).鲍里斯♦阿尔瓦托夫(Boris \nArvatov, 1896—1940 )、鲍里斯•库什纳(Boris 13 \nKushner, 1888—1937)和米克黑尔，塔拉布金\n(Mikhail Tarabukin, 1889—1956)发起了一场关 \n于生产过程中的\"生产艺术”特色和\"艺术家—- \n制造商\"角色的深入讨论。\n1920年3月由艺术部设立的\"艺术文化学院\" \n(iNKhUK)就是争论的中心。最初，画家瓦西\n里・康定斯基(Wassily Kandinsky, 1866—1944) \n的兴趣是研究艺术形式对人产生的心理作用，他 \n极大地推进了艺术文化学院的项目，但是更年轻 \n的画家很快否决了它。因此艺术文化学院采用了 \n一种更客观的方式研究外形和材料及它们的特 \n质，包括质感、颜色、体积、空间和结构。1921 \n年3月，艺术文化学院内组建了构成主义第一小 \n组。第一小组最初的成员包括亚历山大■罗德琴 \n科、他的妻子瓦尔瓦拉•斯捷潘诺娃(Vkrvam \nStepanova, 1894—1958)和阿列克谢•甘(Alexei \nGan, 1889—1940 ),后来弗拉基米尔•斯特伯格 \n(Vladimir Stenberg, 1889—1982)和吉欧尔吉•斯 \n特伯格(Gyorgy Stenberg, 1900—1933 )兄弟等 \n也加入了他们。该工作小组把构成主义作为关涉 \n各种材料组织和产品制造中画家角色的创作方式 \n引入艺术文化学院。成员们强烈地反对\"为艺术 \n而进行艺术创作\"，大力提倡画家创作满足当代 \n社会需求的共产主义形式。一年后，他们的理念 \n被编纂进了阿列克谢•甘的宣言-—《构成主义》\n(Constructivism ),在宣言中他重申反对\"为 \n艺术而艺术\"，提倡\"共产主义在工业生产中 \n的表达\"(图20.07)。宣言封面很可能是由罗\n第 20 章 苏联(1905—1928)\n028",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-011",
+      "ku_id": "K007",
+      "field": "来源主张",
+      "source_id": "S035",
+      "source_span": "PDF第2页",
+      "original_quote": "481，简介\n19世纪末，很多国家出现新现代视觉语言 \n的现象表明，工业化远比它实际的影响要更深远。 \n事实上，20世纪初期的工业生产及国际贸易被 \n英国、法国、美国及德国等极少数几个国家所掌 \n控，这些国家在1900年之前的几十年间就一直 \n主宰着全球经济。即便如此，在这些国家与他国 \n的贸易往来中，原材料远远多于工业产品。这说 \n明了哪怕在工业最为发达的国家，制造业依然处 \n于萌芽阶段\n电力能源的广泛使用以及内燃机的发明促使 \n人类世界迎来了新一轮的技术变革。这两项技术 \n为汽车和飞机制造奠定了基础。1900年，随着 \n高压交流电的供电技术出现并投入使用，电力被 \n工业制造广泛利用。公共交通开始电力化；利用小 \n型电机制造出一系列的新型电器满足了人们生活 \n和工作的多种需求，包括制冷、制热、烹饪、清 \n扫；当然，还有照明，街上亮起了电灯。但是标 \n准化问题依然需要注意，以便不同的家电在不同 \n的系统中都能够传递电流。\n在20世纪，人们见证了交通方式的变革。 \n如果说19世纪时人们的出行主要靠铁路和自行 \n车，而进入20世纪，我们则转而依靠汽车，汽 \n车令个人出行的灵活性大大提升。与此同时，飞 \n机的出现使我们能够轻松地完成长途旅行。由此\n象征工业革命的蒸汽时代，从此宣告结束。\n这些新技术为设计师带来更多可能性的同时 \n也伴随着挑战，设计师的职能被重新定义。虽然 \n自大不列颠在19世纪30年代建立设计学院以来， \n设计对于产品质量的重要性被广泛认可，但还没 \n有任何一个国家把设计和新兴的机械文化完全 \n联系起来。小公司极为看重克里斯托弗•德莱赛\n(Christopher Dresser )这样的设计师，而大公司 \n则更多的依靠发明家、机械师以及工程师这样的 \n技术人员。随着1907年德意志制造联盟的成立， \n德国成为世界上第一个把设计师和工艺制作者联 \n合起来的国家。比如在平面设计中，德国认可了 \n商业艺术在工业中的价值，并创立了诸如《海报》\n(DasPlakat)等杂志来推动其应用。\n当19世纪众多国家追随英国去创办设计学 \n校培养设计师，建立博物馆来提升民众对设计的 \n认知感时，20世纪伊始的德国率先变革了它的 \n工艺美术教育，建立了可供设计师与企业紧密合 \n作的机构，并提出了具有前瞻性的观点：设计对 \n于一个国家异军突起有一定的重要性。\n美国在制造业上依旧处在世界的领先地位， \n02\n尤其体现在流水线作业。它开创了一些理念， \n调整人工劳动力的输出以提高机械化生产的效 \n能，如弗雷德里克，温斯洛•泰勒(Frederick \nWinslow Taylor)的\"科学管理\"。无独有偶， \n在广告领域，不同于以往单纯的审美至上，理论 \n学者沃尔特•迪尔•斯科特(Walter Dill Scott) \n等人奠定了广告说服力的心理学基础。因此，其 \n他工业国家及工业化的国家纷纷学习美国的高效 \n生产和运营方式，同时又效仿德国将艺术与工业 \n相结合，为生产出审美和功能兼备的产品。\n第17章 欧美现代设计(1900-1917)\n528",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-012",
+      "ku_id": "K008",
+      "field": "来源主张",
+      "source_id": "S035",
+      "source_span": "PDF第2页",
+      "original_quote": "481，简介\n19世纪末，很多国家出现新现代视觉语言 \n的现象表明，工业化远比它实际的影响要更深远。 \n事实上，20世纪初期的工业生产及国际贸易被 \n英国、法国、美国及德国等极少数几个国家所掌 \n控，这些国家在1900年之前的几十年间就一直 \n主宰着全球经济。即便如此，在这些国家与他国 \n的贸易往来中，原材料远远多于工业产品。这说 \n明了哪怕在工业最为发达的国家，制造业依然处 \n于萌芽阶段\n电力能源的广泛使用以及内燃机的发明促使 \n人类世界迎来了新一轮的技术变革。这两项技术 \n为汽车和飞机制造奠定了基础。1900年，随着 \n高压交流电的供电技术出现并投入使用，电力被 \n工业制造广泛利用。公共交通开始电力化；利用小 \n型电机制造出一系列的新型电器满足了人们生活 \n和工作的多种需求，包括制冷、制热、烹饪、清 \n扫；当然，还有照明，街上亮起了电灯。但是标 \n准化问题依然需要注意，以便不同的家电在不同 \n的系统中都能够传递电流。\n在20世纪，人们见证了交通方式的变革。 \n如果说19世纪时人们的出行主要靠铁路和自行 \n车，而进入20世纪，我们则转而依靠汽车，汽 \n车令个人出行的灵活性大大提升。与此同时，飞 \n机的出现使我们能够轻松地完成长途旅行。由此\n象征工业革命的蒸汽时代，从此宣告结束。\n这些新技术为设计师带来更多可能性的同时 \n也伴随着挑战，设计师的职能被重新定义。虽然 \n自大不列颠在19世纪30年代建立设计学院以来， \n设计对于产品质量的重要性被广泛认可，但还没 \n有任何一个国家把设计和新兴的机械文化完全 \n联系起来。小公司极为看重克里斯托弗•德莱赛\n(Christopher Dresser )这样的设计师，而大公司 \n则更多的依靠发明家、机械师以及工程师这样的 \n技术人员。随着1907年德意志制造联盟的成立， \n德国成为世界上第一个把设计师和工艺制作者联 \n合起来的国家。比如在平面设计中，德国认可了 \n商业艺术在工业中的价值，并创立了诸如《海报》\n(DasPlakat)等杂志来推动其应用。\n当19世纪众多国家追随英国去创办设计学 \n校培养设计师，建立博物馆来提升民众对设计的 \n认知感时，20世纪伊始的德国率先变革了它的 \n工艺美术教育，建立了可供设计师与企业紧密合 \n作的机构，并提出了具有前瞻性的观点：设计对 \n于一个国家异军突起有一定的重要性。\n美国在制造业上依旧处在世界的领先地位， \n02\n尤其体现在流水线作业。它开创了一些理念， \n调整人工劳动力的输出以提高机械化生产的效 \n能，如弗雷德里克，温斯洛•泰勒(Frederick \nWinslow Taylor)的\"科学管理\"。无独有偶， \n在广告领域，不同于以往单纯的审美至上，理论 \n学者沃尔特•迪尔•斯科特(Walter Dill Scott) \n等人奠定了广告说服力的心理学基础。因此，其 \n他工业国家及工业化的国家纷纷学习美国的高效 \n生产和运营方式，同时又效仿德国将艺术与工业 \n相结合，为生产出审美和功能兼备的产品。\n第17章 欧美现代设计(1900-1917)\n528",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-013",
+      "ku_id": "K009",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第2页",
+      "original_quote": "227 \n•简介\n在1851年的\"水晶宫博览会\" (Crystal \nPalace exhibition)之后，亨利•科尔(Henry \nCole)加强了对作为英国工业文化核心因素—\n \n设计的推动。为达到这一目的，他鼓励英国不断 \n地参与外国举办的世界展览，并在国内组织与之 \n相应的展览，还扩充了南肯辛顿博物馆(South \nKensington Museum)收藏的手工艺品，他希望 \n这些努力能激发英国设计师的想象力。他还主持 \n建立了一个分布广泛的公立设计院校联盟，这个 \n联盟的课程是以复制过去的典例为基础的。\n相对于改善国家工业城市中的拥挤状况以及 \n英国工厂里工人的恶劣工作条件，科尔和他周围 \n那群人更关注于英国的经济扩张。这对于其他人 \n而言依然如此,尤其是那些与即将为人所知的“艺 \n术与手工艺运动\"相关联的理论家和设计师们， \n他们的目的是使设计在关于工业文化条件下的生 \n活和工作可选方案的讨论中居于核心位置。\n英国历史学者、散文家托马斯•卡莱尔 \n(Tomas Carlyle)关于工业化的批评强烈影响了 \n后来成为艺术与手工艺运动设计师的约翰♦拉斯 \n金(John Ruskin)。1829年，在第一次议会改 \n革(Parliamentary Acts )于英国开始设计改革的 \n前几年，卡莱尔( 1795—1881年)在他的《时 \n代的标志》(Signs of the Times ) 一文中哀叹现\n代生活中道德和精神内容的缺失，将当下这一刻 \n命名为\"机械时代\"(Mechanical Age ),以区 \n分于之前的那个他认为更加富有英雄主义、虔诚、 \n崇高及道德的时代。卡莱尔赋予“机械\" 一词的 \n含义远比机器的控制要多得多。他关心工业化是 \n如何最大程度地改变生活方式。他的同胞们全神 \n贯注于发展精确科学，以解释和管理社会生活， \n却将所有的灵感从他们的生存中挤压出去。“借 \n助于我们在机械中的技术\"，他认为，“这已经 \n发生了，在对外部事物的管理中，我们优于其他 \n任何时代；而同时，在纯粹道德本性的任何层面， \n在精神和个性的真正尊严中，我们或许又劣于大 \n多数文明时代。\"\n克莱尔关于道德缺失的担忧在他的朋友约 \n翰•拉斯金(John Ruskin, 1819—1900 年)那里 \n获得了共鸣。拉斯金开始是一位艺术批评家， \n在转向建筑和设计之前，推崇特纳(J. M.W. \nTurner)混沌而高度情感化的绘画，但最终他又 \n转向了政治经济学。在他的《建筑的七盏灯》(7%e \nSeven Lamps of Architecture \n9 1849 年)一■书中， \n拉斯金提出了许多后来成为指导艺术与手工艺实 \n践的标志性准则：手工艺的道德、材料的诚实， \n以及置身其中的设计的简洁性。1853年，他出 \n版了《威尼斯之石》(The Stones of Venice ), \n此书延续了普金(A. W. N. Pugin )几年前关于 \n哥特艺术的论断。但是拉斯金支持较为适度的威 \n尼斯哥特式，而不是启迪了普金大多数设计的 \n大教堂的新哥特式。拉斯金并不是普金那样的 \n虔诚信徒，他对宣扬一种宗教风格并无兴趣。 \n在他的著名章节“哥特的天性”(The Nature of \nGothic)中，他越过风格而指向威尼斯建造者的 \n劳动实践，赞扬手与眼之间错综复杂的关系，他\n第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)\n250",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-014",
+      "ku_id": "K010",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第3页",
+      "original_quote": "认为正是这些赋予他们的作品以个性。\n2.永远不要为自身利益而追求一种精确的结\n在认同克莱尔对于机械批评的基础上，拉斯 \n金批评那些看起来过于完美的建筑和室内，他认 \n为这样的完美抑制了人类精神中的不确定性，这 \n种不确定性如果呈现为一种较粗糙的结果可能更 \n好。他同样关注自身工作过程中快乐的衰减以及 \n对于财富的质疑，将其等同于人类自由的不健康\n2K 的缺失。“机器取代技工是一种真正的堕落”， \n他写道，\"它远远超过了同时代的其他任何罪恶， \n正将这个国家各地的大众带人到徒劳、没有条理、 \n破坏性的斗争中，而对于斗争所争取的自由，他 \n们对自己都无法解释其本质。\"\n拉斯金间接地批评了亚当♦史密斯(Adam \nSmith),亚当在《国富论》(The Wealth os \nNations, 1776年)中以一家扣针厂中的劳动分工 \n为例揭示了工厂系统的优点。与密尔(Mill)相 \n反，拉斯金在“哥特艺术的本质”(The Nature \nofGothic)中认为，劳动分工侵害了人类的自尊。\n\"人被划分为细小的部^^—\n被打碎为生活的片 \n段和碎屑；以至于一个人身上所剩余的所有才智 \n碎片已经不足以制作一个扣针或一个钉子，而只 \n能在制作一个扣针针尖或者一个钉子头中耗尽自 \n身。\"就像克莱尔一样，拉斯金认识到了英国在 \n生产各种物品中所具有的力量，“但是\"，他补 \n充道，\"去点亮、去强化、去精炼，或者去塑造 \n一种唯一的生活精神，而永远不要进入我们对优 \n势的算计之中。”\n“哥特艺术的本质”中最为人再三引用的段 \n落是拉斯金对创造富有价值的产品和提高劳动力 \n所描述的三条规则：\n1 .永远不要鼓励制作没有任何必要性的任何 \n物品，这类物品没有什么创造性值得分享。\n果，除非为了一些实际或者崇高的结果。\n3.永远不要鼓励任何形式的模仿或复制，除 \n非是作为出于保存伟大作品目的的记录。\n拉斯金既不是建筑师也不是工匠，他不得不 \n去寻找那些他所认可的、受其准则所启发的他人 \n作品作为例子。在1851至1854年间，他支持一 \n群自称为\"拉斐尔前派兄弟会\"(Pre-Raphaelite \nBrotherhood )的画家，因为他们受到了 15世纪 \n和16世纪意大利艺术的启发。因为反对皇家学 \n院的生硬绘画，所以他们在所推崇的中世纪主题 \n中寻找对生活更富有浪漫和精神视角的描绘。 \n在这群人中，但丁 •迦百利.罗塞蒂(Dante \nGabriel Rosetti, 1828—1882 年)、福特•马多克 \n斯•布朗(Ford Maddox Brown, 1821—1893 年) \n后来积极地与设计师威廉•莫里斯和他的朋友爱 \n德华♦伯恩•琼斯(Edward Burne-Jones, 1833— \n1898年)进行联系。琼斯是一个非常有天赋的 \n画家，他在自己的绘画以及与莫里斯合作的很多 \n项目中都采用\"拉斐尔前派\"的中世纪主题。\n1854年，拉斯金在伦敦东区的\"伦敦工人 \n学院”(Working Men's College)里开始实施他 \n想要做一名教师的人生理想。这个学院在那一 \n年刚刚由\"基督教社会主义运动\"(Christian \nSocialist movement)中的杰出人物弗里德里克•丹 \n尼森•莫里斯(F. D. Maurice, 1805—1872 年) \n创立。这所拉斯金在这里教授制图与设计的学院 \n令人联想起之前已经在英格兰和美国组建起来的 \n技工学院(Mechanics' Institutes )。工人学院的 \n目的是为工人提供一种比他们在工厂所能接受到 \n的更深层次的知识。这需要通过包括制图、历 \n史、科学和艺术方面的一系列课程来实现。拉\n251\n世界设计史1",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-015",
+      "ku_id": "K011",
+      "field": "来源主张",
+      "source_id": "S035",
+      "source_span": "PDF第2页",
+      "original_quote": "481，简介\n19世纪末，很多国家出现新现代视觉语言 \n的现象表明，工业化远比它实际的影响要更深远。 \n事实上，20世纪初期的工业生产及国际贸易被 \n英国、法国、美国及德国等极少数几个国家所掌 \n控，这些国家在1900年之前的几十年间就一直 \n主宰着全球经济。即便如此，在这些国家与他国 \n的贸易往来中，原材料远远多于工业产品。这说 \n明了哪怕在工业最为发达的国家，制造业依然处 \n于萌芽阶段\n电力能源的广泛使用以及内燃机的发明促使 \n人类世界迎来了新一轮的技术变革。这两项技术 \n为汽车和飞机制造奠定了基础。1900年，随着 \n高压交流电的供电技术出现并投入使用，电力被 \n工业制造广泛利用。公共交通开始电力化；利用小 \n型电机制造出一系列的新型电器满足了人们生活 \n和工作的多种需求，包括制冷、制热、烹饪、清 \n扫；当然，还有照明，街上亮起了电灯。但是标 \n准化问题依然需要注意，以便不同的家电在不同 \n的系统中都能够传递电流。\n在20世纪，人们见证了交通方式的变革。 \n如果说19世纪时人们的出行主要靠铁路和自行 \n车，而进入20世纪，我们则转而依靠汽车，汽 \n车令个人出行的灵活性大大提升。与此同时，飞 \n机的出现使我们能够轻松地完成长途旅行。由此\n象征工业革命的蒸汽时代，从此宣告结束。\n这些新技术为设计师带来更多可能性的同时 \n也伴随着挑战，设计师的职能被重新定义。虽然 \n自大不列颠在19世纪30年代建立设计学院以来， \n设计对于产品质量的重要性被广泛认可，但还没 \n有任何一个国家把设计和新兴的机械文化完全 \n联系起来。小公司极为看重克里斯托弗•德莱赛\n(Christopher Dresser )这样的设计师，而大公司 \n则更多的依靠发明家、机械师以及工程师这样的 \n技术人员。随着1907年德意志制造联盟的成立， \n德国成为世界上第一个把设计师和工艺制作者联 \n合起来的国家。比如在平面设计中，德国认可了 \n商业艺术在工业中的价值，并创立了诸如《海报》\n(DasPlakat)等杂志来推动其应用。\n当19世纪众多国家追随英国去创办设计学 \n校培养设计师，建立博物馆来提升民众对设计的 \n认知感时，20世纪伊始的德国率先变革了它的 \n工艺美术教育，建立了可供设计师与企业紧密合 \n作的机构，并提出了具有前瞻性的观点：设计对 \n于一个国家异军突起有一定的重要性。\n美国在制造业上依旧处在世界的领先地位， \n02\n尤其体现在流水线作业。它开创了一些理念， \n调整人工劳动力的输出以提高机械化生产的效 \n能，如弗雷德里克，温斯洛•泰勒(Frederick \nWinslow Taylor)的\"科学管理\"。无独有偶， \n在广告领域，不同于以往单纯的审美至上，理论 \n学者沃尔特•迪尔•斯科特(Walter Dill Scott) \n等人奠定了广告说服力的心理学基础。因此，其 \n他工业国家及工业化的国家纷纷学习美国的高效 \n生产和运营方式，同时又效仿德国将艺术与工业 \n相结合，为生产出审美和功能兼备的产品。\n第17章 欧美现代设计(1900-1917)\n528",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-016",
+      "ku_id": "K012",
+      "field": "来源主张",
+      "source_id": "S019",
+      "source_span": "PDF第2页",
+      "original_quote": "•简介\n中国的工业化进程始于清末，当1937年日 \n本入侵后，这一发展变得更为缓慢，开设于通商 \n口岸的海外公司也在以农业为主要目的的广大农 \n村地区异常缓慢地发展着,在众多的通商口岸中， \n上海的现代化特征最为明显，这不仅表现在它所 \n具有的大规模生产基础中，还表现在它对西方影 \n响的广泛接纳上。\n清王朝统治者反对改革的态度引起了当时社 \n会的不满，这也直接引发了 -场由孙中山(Sun \nYat-sen)领导的革命运动，清王朝由此覆灭。在 \n军队领导人袁世凯(Yuan Shikai)之前，孙中山 \n曾短暂地担任过新民主共和国的总统，后来，曾 \n任清政府总理的袁世凯取代了他的职位，孙中山 \n便成为了全新的政治党派—\n国民党的领导者， \n在随后的政治斗争中，这个党派扮演了重要的 \n角色。\n1914年，日本对德国宣战并占领了其在中 \n国山东省的租借地--胶州，在之后的时间里， \n日本提出了对华\"二十一条\"。尽管这个条约从 \n未被批准，但中国政府随后便接受了谈判的要求。\n在短暂地宣告复辟之后，袁世凯于1916年 \n年中去世，这不仅令中国的政治出现了一个空窗 \n期，也导致一段时间内国民党与中国军阀之间展 \n开了争夺权力的混战。与此同时，一战之后的《凡\n尔赛条约》也确认了日本在胶州的权力，这也成 \n为1919年中国五四运动的导火索，学生与知识 \n分子在这场运动中谴责了发展缓慢的中国现代化 \n进程，数以百计的新刊物抨击了中国的传统，并 \n赞美了国外关于社会及文化的思想。1921年， \n中国共产党正式成立。\n1921年至1922年间，一群外国势力召开了 \n华盛顿会议，他们签署的条约中否认了日本对胶 \n州的主权，同时也肯定了 \"门户开放政策”，这 \n为他们在中国的通商口岸提供了相当大的自由， \n也决定了国外公司及企业家能够继续在中国的经 \n济发展中扮演一个重要的角色。\n由于未能成功地获得西方国家的支持，孙中 \n山在国民党与共产党间建立了合作关系，并在接 \n受了俄国的支持后按照苏维埃阵线重组了自己的 \n政党。1924年的第一次政党会议中，国民党接 \n受了孙中山的三民主义：民族、民权、民生。\n1925年，孙中山逝世，政党的领导权被移 \n交给曾领导军队发起北伐战争掌控中国南方及中 \n部地区的蒋介石(Chiang Kai-shek ),他不仅不 \n再延续孙中山倡导的国共合作关系，还处决了共 \n产党的许多领导者，此后，国民党和共产党之间 \n发生了长时间的内战。蒋介石选择南京作为新政 \n府的首都，从1927年到1937年的执政时期也被 7 5 5 \n称为\"南京十年”。1921年，中国共产党正式 \n成立。共产党在江西建立了政权，但蒋介石持续 \n的军事行动迫使他们在1934年离开这里开始万 \n里长征，此时，毛泽东(Mao Zedong )是共产 \n党的主要领导人。共产党人在延安建立了根据 \n地，他们在这里继续抗击国民党。由蒋介石号 \n召的“新生活运动”主旨在于加强个人纪律、 \n打造个性、反对浪费与腐败，国民党试图通过\n第35章 亚洲：中国和暹罗( 1900—1939)\n850",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-017",
+      "ku_id": "K013",
+      "field": "来源主张",
+      "source_id": "S019",
+      "source_span": "PDF第3页",
+      "original_quote": "宣传活动和对不守条约之人加以惩罚来实现运 \n动的主张。\n在两党斗争中渔翁得利的日本于1931年入 \n侵中国东北,并在次年在东北建立了\"日伪政府”。 \n5年后，日本展开全面侵华战争，挑起了一场关 \n乎中国统一战线的斗争，这很快成为日本实现更 \n大野心的一部分，他们希望能够通过“大东亚共 \n荣圈” (Greater East Asia Co-Prosperity Sphere ) \n来掌控整个亚洲，二战期间，盟军也在太平洋战 \n场上遇到了日军的挑战。\n二战前，除了在1949年永久性改名为\"泰国” \n的暹罗以外，东南亚地区基本都处于殖民统治之 \n下。老挝、柬埔寨和越南都是法属印度支那的一 \n部分；现为印度尼西亚的荷兰东印度群岛则属于 \n荷兰，此外还有英属缅甸、马来半岛和新加坡； \n在美国的统治下，菲律宾通过一系列努力逐步迈 \n向独立。虽然暹罗保持了独立并信奉经济上的自 \n给自足，但它依然主要依赖出口柚木和锡，而旦 \n仅有极少数自主生产的完成品，地方手工业生产 \n在本地乡村的持续发展情况与印度较为近似，而 \n城市则支持着一些小型的工业生产，如金属、瓷 \n砖及家具工坊、印刷机和重型机械维护。在大多 \n数情况下，殖民者将本土手工艺视作一种艺术形 \n式在欧洲展览。\n■中国\n手工艺、早期工业化及早期设计\n西方工业给中国带来的最初影响表现在通 \n商口岸，1842年《南京条约》(the Treaty of \nNanjing)签订后，这些口岸相继确立，并于\n1895年起向外国投资者开放，它们不仅是繁忙 \n的工业活动中心,如同英国货在印度的情形一样， \n通商口岸上的工厂机制产品也与本地手工业产品\n展开了激烈的竞争。\n阿尔伯特■费惟恺(Albert Feuerwerker )指出. \n在共和时期，手工业仍然是占有主导地位的生产 \n方式,直到1933年.它们承担了 70%的工业产出。 \n人口数量中占据比例最大的农村人主要还是依赖 \n自己的手工技术而非工业制品。虽然，绝大多数 \n产品还是由乡村中的小型工坊或包括为有钱的客 \n户定制奢侈品的郊区手工艺人生产制作，但农民 \n们通常会在农闲之余从事家庭手工生产。较大的 \n工坊或\"生产商”主要位于城市内，即便在经营 \n中没有动力机械，但它们还是采用了现代工业的\n生产方式。\n为了与通商口岸的大批量产品及其他海外商 \n品竞争，中国的企业家们将注意力集中到那些无 \n须复杂技术或巨大经济投资的项目上,即纺织品， \n但这些却是中国工业化过程初始阶段中粗制滥造 \n的产品。一般而言，民国早期的中国商人既不屑 \n于继承清代的传统，对其技术也持以蔑视的态度， \n因此，他们在与国外公司竞争时并无很大的胜算。756\n最初，许多小工坊都是为了进行机械维修而 \n成立的，但随后也有一些较好地转型成为工业产 \n品的制造商。这些工厂主们常常在为海外公司工 \n作时积累经验，或是出国学习研修。即便在清朝， \n许多技术人员都曾通过政府的资助与管理在铁路\n工厂和军火库完成了学习。\n早期工坊的典范当属大隆铁工厂(Ta- \niling Machinery Works ),这是由严裕棠(Yan \nYutang,生卒不详，译者注：严裕棠生卒年当为 \n1880—1958)等人在1902年创办的，1906年,\n851\n世界设计史2",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-018",
+      "ku_id": "K014",
+      "field": "来源主张",
+      "source_id": "S005",
+      "source_span": "PDF第3页",
+      "original_quote": "的水平。1929年，美国股票市场崩盘也影响到 \n了德国，然而，召回借款和重建经济新时代的结 \n果却是政治上的一片混乱。国家社会党，或是被 \n称为纳粹党的派别在充满痛苦、失望与愤懑的大 \n环境中获得了更多的权力。希特勒，这个民主政 \n权最大的竞争对手，在1933年1月30日成为共 \n和国的首脑。\n•制造联盟，艺术委员会和十一 \n月学社\n在一战中的失败使德国的海外商贸事业受到 \n了挫折。这一境况不仅是因为一战毁坏了德国的 \n工业生产，还因为这些民族性产品在海外市场上 \n原本并不受欢迎。在1914年的科隆博览会上， \n德意志制造联盟成员赫尔曼•穆特休斯(Herman \nMuthesius)与声称在工业生产中依然应当保持 \n艺术个性的亨利•凡•德，威尔德(Henry Van \nde Velde )就标准化问题展开了一场激烈的争论。 \n这场争论因战争而中止，但其作用却在于强化了 \n德国工业的机械化进程，从而也为那些手工生产 \n的支持者提供了新的发展契机。\n制造联盟在战后重建时，其中的一部分成员 \n也开始倾向于手工生产方式。1919年9月的联 \n盟会议之后，时任联盟主席的建筑师汉斯，波尔 \n兹格(HansPolzig, 1869—1936 )在一次主题演 \n讲中明确指出了工业生产与手工艺术之间的区 \n别。波尔兹格将工业生产视作无情的逐利者，而 \n艺术与手工则被视为自身价值的坚守者。他认为， \n只有艺术家与手工业者才能够制造出具有真正价 \n值的物品。虽然波尔兹格的演讲获得了一定的认 \n同，但更多的联盟成员却依然对他讨论工业生产\n与手工业的目的质疑。在这些反对者中，主张优 \n质设计的机械制造生产商罗伯特•博世(Robert \nBosch, 1861-1942 )对于波尔兹格认为机械生产 \n不具有艺术性，且其较之于艺术和建筑呈现出明 \n显劣势的言论极为愤慨。\n波尔兹格将工业设计认定为无情的资本主义 \n产物，也解释了战后大量左翼文化团体出现的原 \n因，如左翼艺术与建筑家团体艺术委员会和激进 \n艺术组织十一月学社(十一月组织)，他们对工 \n业设计无比反感，并试图营造出一个具有前工业 \n社会时期特征的理想世界。\n沃尔特•格罗皮乌斯(WalterGropius, 1883— \n1969)是工作者协会主旨的忠实拥护者，他在 \n1919年4月成为包豪斯的校长，同时也是德意 \n志制造联盟的成员，有关于他的设计思想研究是 \n一项十分有趣的课题。战前，格罗皮乌斯曾短暂 \n地任职于彼得♦贝伦斯(Peter Behrens )工作室， \n在这里，他为通用电气公司(AEG)进行设计指 \n导，并为柯尼斯堡(Konigsberg)铁路工厂设计 \n过机车车身与卧铺车厢的内饰。他还与阿道夫，迈 \n耶(Adolf Meyer) 一起设计了德国最早的玻璃 \n幕墙建筑--法格斯鞋植厂。由于格罗皮乌斯从 \n未解释过他最终为何从一位深谙工业设计规律的 \n艺术家和建筑师，转变为前工业社会形态手工业 \n劳作模式的拥护者，因此，我们只能对个中缘由 \n进行猜测。作为工作者协会的成员，格罗皮乌斯 \n或许是深感于战争所造成的巨大破坏力，从而希 \n望能够通过复兴手工业的方式来摆脱工业社会带 \n来的窒息感，以此重现具有高尚道德情操的手工 \n业社会环境。格罗皮乌斯将艺术工作者协会的重 \n要理念融合成为了包豪斯宣言，他要求所有的手 \n工业都应当被置于大建筑的体系下。\n055\n世界设计史2",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-019",
+      "ku_id": "K015",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第2页",
+      "original_quote": "227 \n•简介\n在1851年的\"水晶宫博览会\" (Crystal \nPalace exhibition)之后，亨利•科尔(Henry \nCole)加强了对作为英国工业文化核心因素—\n \n设计的推动。为达到这一目的，他鼓励英国不断 \n地参与外国举办的世界展览，并在国内组织与之 \n相应的展览，还扩充了南肯辛顿博物馆(South \nKensington Museum)收藏的手工艺品，他希望 \n这些努力能激发英国设计师的想象力。他还主持 \n建立了一个分布广泛的公立设计院校联盟，这个 \n联盟的课程是以复制过去的典例为基础的。\n相对于改善国家工业城市中的拥挤状况以及 \n英国工厂里工人的恶劣工作条件，科尔和他周围 \n那群人更关注于英国的经济扩张。这对于其他人 \n而言依然如此,尤其是那些与即将为人所知的“艺 \n术与手工艺运动\"相关联的理论家和设计师们， \n他们的目的是使设计在关于工业文化条件下的生 \n活和工作可选方案的讨论中居于核心位置。\n英国历史学者、散文家托马斯•卡莱尔 \n(Tomas Carlyle)关于工业化的批评强烈影响了 \n后来成为艺术与手工艺运动设计师的约翰♦拉斯 \n金(John Ruskin)。1829年，在第一次议会改 \n革(Parliamentary Acts )于英国开始设计改革的 \n前几年，卡莱尔( 1795—1881年)在他的《时 \n代的标志》(Signs of the Times ) 一文中哀叹现\n代生活中道德和精神内容的缺失，将当下这一刻 \n命名为\"机械时代\"(Mechanical Age ),以区 \n分于之前的那个他认为更加富有英雄主义、虔诚、 \n崇高及道德的时代。卡莱尔赋予“机械\" 一词的 \n含义远比机器的控制要多得多。他关心工业化是 \n如何最大程度地改变生活方式。他的同胞们全神 \n贯注于发展精确科学，以解释和管理社会生活， \n却将所有的灵感从他们的生存中挤压出去。“借 \n助于我们在机械中的技术\"，他认为，“这已经 \n发生了，在对外部事物的管理中，我们优于其他 \n任何时代；而同时，在纯粹道德本性的任何层面， \n在精神和个性的真正尊严中，我们或许又劣于大 \n多数文明时代。\"\n克莱尔关于道德缺失的担忧在他的朋友约 \n翰•拉斯金(John Ruskin, 1819—1900 年)那里 \n获得了共鸣。拉斯金开始是一位艺术批评家， \n在转向建筑和设计之前，推崇特纳(J. M.W. \nTurner)混沌而高度情感化的绘画，但最终他又 \n转向了政治经济学。在他的《建筑的七盏灯》(7%e \nSeven Lamps of Architecture \n9 1849 年)一■书中， \n拉斯金提出了许多后来成为指导艺术与手工艺实 \n践的标志性准则：手工艺的道德、材料的诚实， \n以及置身其中的设计的简洁性。1853年，他出 \n版了《威尼斯之石》(The Stones of Venice ), \n此书延续了普金(A. W. N. Pugin )几年前关于 \n哥特艺术的论断。但是拉斯金支持较为适度的威 \n尼斯哥特式，而不是启迪了普金大多数设计的 \n大教堂的新哥特式。拉斯金并不是普金那样的 \n虔诚信徒，他对宣扬一种宗教风格并无兴趣。 \n在他的著名章节“哥特的天性”(The Nature of \nGothic)中，他越过风格而指向威尼斯建造者的 \n劳动实践，赞扬手与眼之间错综复杂的关系，他\n第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)\n250",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-020",
+      "ku_id": "K016",
+      "field": "来源主张",
+      "source_id": "S035",
+      "source_span": "PDF第2页",
+      "original_quote": "481，简介\n19世纪末，很多国家出现新现代视觉语言 \n的现象表明，工业化远比它实际的影响要更深远。 \n事实上，20世纪初期的工业生产及国际贸易被 \n英国、法国、美国及德国等极少数几个国家所掌 \n控，这些国家在1900年之前的几十年间就一直 \n主宰着全球经济。即便如此，在这些国家与他国 \n的贸易往来中，原材料远远多于工业产品。这说 \n明了哪怕在工业最为发达的国家，制造业依然处 \n于萌芽阶段\n电力能源的广泛使用以及内燃机的发明促使 \n人类世界迎来了新一轮的技术变革。这两项技术 \n为汽车和飞机制造奠定了基础。1900年，随着 \n高压交流电的供电技术出现并投入使用，电力被 \n工业制造广泛利用。公共交通开始电力化；利用小 \n型电机制造出一系列的新型电器满足了人们生活 \n和工作的多种需求，包括制冷、制热、烹饪、清 \n扫；当然，还有照明，街上亮起了电灯。但是标 \n准化问题依然需要注意，以便不同的家电在不同 \n的系统中都能够传递电流。\n在20世纪，人们见证了交通方式的变革。 \n如果说19世纪时人们的出行主要靠铁路和自行 \n车，而进入20世纪，我们则转而依靠汽车，汽 \n车令个人出行的灵活性大大提升。与此同时，飞 \n机的出现使我们能够轻松地完成长途旅行。由此\n象征工业革命的蒸汽时代，从此宣告结束。\n这些新技术为设计师带来更多可能性的同时 \n也伴随着挑战，设计师的职能被重新定义。虽然 \n自大不列颠在19世纪30年代建立设计学院以来， \n设计对于产品质量的重要性被广泛认可，但还没 \n有任何一个国家把设计和新兴的机械文化完全 \n联系起来。小公司极为看重克里斯托弗•德莱赛\n(Christopher Dresser )这样的设计师，而大公司 \n则更多的依靠发明家、机械师以及工程师这样的 \n技术人员。随着1907年德意志制造联盟的成立， \n德国成为世界上第一个把设计师和工艺制作者联 \n合起来的国家。比如在平面设计中，德国认可了 \n商业艺术在工业中的价值，并创立了诸如《海报》\n(DasPlakat)等杂志来推动其应用。\n当19世纪众多国家追随英国去创办设计学 \n校培养设计师，建立博物馆来提升民众对设计的 \n认知感时，20世纪伊始的德国率先变革了它的 \n工艺美术教育，建立了可供设计师与企业紧密合 \n作的机构，并提出了具有前瞻性的观点：设计对 \n于一个国家异军突起有一定的重要性。\n美国在制造业上依旧处在世界的领先地位， \n02\n尤其体现在流水线作业。它开创了一些理念， \n调整人工劳动力的输出以提高机械化生产的效 \n能，如弗雷德里克，温斯洛•泰勒(Frederick \nWinslow Taylor)的\"科学管理\"。无独有偶， \n在广告领域，不同于以往单纯的审美至上，理论 \n学者沃尔特•迪尔•斯科特(Walter Dill Scott) \n等人奠定了广告说服力的心理学基础。因此，其 \n他工业国家及工业化的国家纷纷学习美国的高效 \n生产和运营方式，同时又效仿德国将艺术与工业 \n相结合，为生产出审美和功能兼备的产品。\n第17章 欧美现代设计(1900-1917)\n528",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-021",
+      "ku_id": "K017",
+      "field": "来源主张",
+      "source_id": "S030",
+      "source_span": "PDF第2页",
+      "original_quote": "289 \n-简介\n在19世纪晚期涌现出来的，遍及欧洲的以 \n赋予装饰艺术新生命为目的的各种不同运动经 \n常被放在常见的标题--“新艺术运动\"(Art \nNouveau)下进行认识。该名词首次获得广泛 \n传播是在1895年，当时，德国艺术品商人希格 \n弗里德•宾(Siegfried Bing)将它作为他在巴 \n黎的一家门店的名字，他在这里出售绘画、雕 \n塑、家具和其他装饰品。然而，更早的使用是 \n在1884年，比利时艺术推动者奥克特瓦•慕斯 \n(Octave Maus )和其他合作者将他们自己称作 \n\"Art Nouveau\"的追随者，这个词汇在这里只 \n是被理解为一种新的艺术。\n与许多学者和批评家的主张相反，在欧洲和 \n孤立的美国，引发一种新艺术的动力从来没有形 \n成一种统一的风格。具体地说，这些作品包含了 \n从比利时建筑师维克多•霍塔(Victor Horta) \n的塔赛尔饭店(Tassel House)上扭曲的铁制植 \n物卷须到苏格兰建筑师查尔斯•雷尼•麦金托什 \n(Charles Rennie Mackintosh )椅子上整洁的方 \n格子。虽然一些艺术家和设计师相当国际化，他 \n们对于彼此的作品都有着很深的认识，其他人则 \n更多地以当地环境为主，他们从没有把自己看作 \n是一场更大运动的一部分。\n然而，他们共同具备的是对于一种成为自己\n时代主宰而不是传统的传送者的渴求。这并不 \n意味着对于传统形式和风格的完全拒绝，它暗 \n示着一种对于现状而不是过往的承诺。因此， \n19世纪晚期的新艺术是一种文化现代性的早 \n期表现。法国诗人查尔斯•波德莱尔(Charles \nBaudelaire )在其1863年颇有影响的文章《现代 \n时期的画家》(The Painter of Modern Life )中 \n通过论证美也是特定环境下的一种产物，可以从 \n“时代、时装、道德和品位\"中得出，以此挑 \n战了传统美学把美看成不朽的观念。波德莱尔 \n是最早的几个为当代艺术品辩护的批评家之一， \n这是很有价值的，他认为美学不过是当代生活的 \n产物。\n除了对当代性的反映外，文化现代性的第二 \n个特征是作为美术或者是装饰艺术基础的主观性 \n的产生。因此，艺术家的身份不只是由他或者她 \n根据所接受的风格生产绘画、家具或瓷器过程中 \n的技术所证实的，还包括对某种东西的原创能 \n力。艺术的主观性因此而与原创性联系起来，它 \n意味着对过去表现的接弃。如法国小说家司汤达 \n(Stendhal),他关于现代性的思考比波德莱尔 \n早了几十年，他注意到，想要转变现代一些艺术 \n家已有的对美学的观念，可能要冒着震惊公众的 \n风险。他们所创造出来的艺术、文学或装饰品是 \n过去的经验所没有准备好去理解的。\n始于19世纪80年代的象征主义运动突出了 \n作为艺术基础的内心体验。这也是对于主观性强 \n调的一个结果。象征主义对艺术和文学的反应 \n描绘了世界的可观察到的现象，如艺术史家罗 \n伯特•哥德瓦尔特(Robert Goldwater)对它的 \n特征所归纳的，象征主义来自于表达“内心不可 \n见世界\"的冲动。象征主义画家如奥迪隆-雷东\n第12章 新艺术和装饰的冲动(1890—1914)\n318",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-022",
+      "ku_id": "K018",
+      "field": "来源主张",
+      "source_id": "S004",
+      "source_span": "PDF第10页",
+      "original_quote": "•艺术部、人民教育委员会\n人民教育委员会(Narkompros)是布尔什维 \n克掌权后不久就设立的部门之一。为了完成广 \n泛的教育任务，委员会设立了艺术部。该部的 \n责任包括组织各种美术展会，设立新博物馆并且 \n推行应用艺术。它的分部之一负责设计了 1200 \n多张革命纪念日海报和组织了近2000场扫盲活 \n动。奥尔加♦罗扎诺瓦(Olga Rozanova, 1886- \n1981)领导艺术与生产分部(Art and Production \nSubsection),她之前与俄国未来主义关系密切。 \n后来成为构成主义运动中心人物的亚历山大•罗 \n德琴科(Alexander Rodchenko, 1891—1956)曾 \n协助她的工作。他们的成就之一就是重建了某 \n些在内战期间停止运转的工艺车间并开设了一 \n些新车间。另一个成就是组织召开了 1919年的 \n第一届全俄艺术与生产会议(FirstAll-Russian \nConference on Art and Production)。\n艺术部的主要目标是制定一项发展战略，来 \n让艺术家从事工业设计。这一问题从1907年德 \n意志制造同盟(DeutscherWerkbund)成立初期 \n就成为被关注的核心，与德国相比，在俄国关于 \n该问题的探讨却很少。1905年，P. S.斯特拉 \n霍夫(P. S. Strakhov,生卒不详)在圣彼得堡的 \n《技术与生活之美》(Technology and the Beauty \nos Life)演讲稿中提出了这一问题。后来他出版 \n了一本详尽论述该问题的书，名为《技术的美学 \n任务》(The Aesthetic Tasks of Technology ),在 \n书中他提出画家应该接受更多的技术训练，而工 \n程师需要进一步加深对美学的学习。\n内战期间，俄国工厂有的因承受不了从私 \n人所有制转型到计划经济体制的压力而衰败，\n有的工厂被红军征用来生产军用物品。然而， \n艺术部的理论家，特别是奥希普•布里克(Osip \nBrik, 1888—1937 ).鲍里斯♦阿尔瓦托夫(Boris \nArvatov, 1896—1940 )、鲍里斯•库什纳(Boris 13 \nKushner, 1888—1937)和米克黑尔，塔拉布金\n(Mikhail Tarabukin, 1889—1956)发起了一场关 \n于生产过程中的\"生产艺术”特色和\"艺术家—- \n制造商\"角色的深入讨论。\n1920年3月由艺术部设立的\"艺术文化学院\" \n(iNKhUK)就是争论的中心。最初，画家瓦西\n里・康定斯基(Wassily Kandinsky, 1866—1944) \n的兴趣是研究艺术形式对人产生的心理作用，他 \n极大地推进了艺术文化学院的项目，但是更年轻 \n的画家很快否决了它。因此艺术文化学院采用了 \n一种更客观的方式研究外形和材料及它们的特 \n质，包括质感、颜色、体积、空间和结构。1921 \n年3月，艺术文化学院内组建了构成主义第一小 \n组。第一小组最初的成员包括亚历山大■罗德琴 \n科、他的妻子瓦尔瓦拉•斯捷潘诺娃(Vkrvam \nStepanova, 1894—1958)和阿列克谢•甘(Alexei \nGan, 1889—1940 ),后来弗拉基米尔•斯特伯格 \n(Vladimir Stenberg, 1889—1982)和吉欧尔吉•斯 \n特伯格(Gyorgy Stenberg, 1900—1933 )兄弟等 \n也加入了他们。该工作小组把构成主义作为关涉 \n各种材料组织和产品制造中画家角色的创作方式 \n引入艺术文化学院。成员们强烈地反对\"为艺术 \n而进行艺术创作\"，大力提倡画家创作满足当代 \n社会需求的共产主义形式。一年后，他们的理念 \n被编纂进了阿列克谢•甘的宣言-—《构成主义》\n(Constructivism ),在宣言中他重申反对\"为 \n艺术而艺术\"，提倡\"共产主义在工业生产中 \n的表达\"(图20.07)。宣言封面很可能是由罗\n第 20 章 苏联(1905—1928)\n028",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-023",
+      "ku_id": "K019",
+      "field": "来源主张",
+      "source_id": "S020",
+      "source_span": "PDF第2页",
+      "original_quote": "立，但是两年后就被解散了。与此同时，一系列 \n的社会主义组织也同时被禁止。\n•简介\n日本在从1868年到1912年明治天皇逝世的 \n明治时代(The Meiji era)开始崛起成为亚洲主 \n要的经济军事力量强国。在此期间，日本野心勃 \n勃地开展工业，刺激重工业的快速增长，并在 \n1894年至1895年的甲午中日战争和1904年至 \n1905年的日俄战争中获得了胜利。日本在第一 \n次世界大战中支持同盟国，并在战后获得了中国 \n德租界地的控制权。\n直到二战结束甚至更长的时期内，日本都是 \n唯一拥有工业化政策的亚洲国家。被英国、法国 \n和荷兰殖民了大片领土的中国实际上没有任何竞 \n争力，它由于政治局势和薄弱的经济基础，工业 \n化发展缓慢。日本的大正时代(The Taisho era ) \n从1912年开始到1926年结束。这是一个政治相 \n对开放的时期，也是这个国家试图去建立其现代 \n化格局的时期。接受现代化精神的年轻人被称为 \n现代男孩(mobo),他们的女朋友被称为现代 \n女孩(moga)。1923年的关东大地震，使日本 \n陷入了一个巨大的灾难。这次地震震毁了东京的 \n许多区域，也迫使日本制定了包括道路、交通、 \n公园和新住房等方面的现代化重建计划。日本政 \n府在政策的制定上比大正时代更加开放了，但极 \n端的政治组织依旧还是不能被容忍。1917年的 \n布尔什维克革命刺激了 1922年日本共产党的成\n大正时代见证了城市新型中产阶级的出现， \n但是强大的经济命脉依旧掌握在少数富有的商人 \n手中，他们带领着财阀或者家族式大企业，在 \n诸如银行、造船、炼铁、采矿和化学行业等不 \n同的领域控制国家经济。最初的\"四大\"财阀 \n为三井、三菱、住友和安田(Mitsui, Mitsubishi, \nSumitomo, Yasuda)。和许多欧美的大型企业一 \n样，他们企图建立自己的商业结构，让不同的企 \n业尽可能垂直型整合。紧随其后的是第二波\"新 \n财阀\"，他们由野心勃勃的年轻企业创立，他们 \n中的许多人都在工程学院接受过教育。当日本在 \n20世纪30年代开始实行军事化的时候，老财阀 \n和新财阀都与军方密切合作。相对地，财阀之外 \n的其他日本生产商规模都很小，仅有不到100名 \n的员工，有的厂商甚至不足10名员工。\n日本财阀的控制领域主要集中于重工业和 \n军事技术，而维持国内日常生活的消费品大多 \n都由小公司生产，这一点非常不同于美国和欧 \n洲。在美国和欧洲，诸如通用电气(General \nElectric)、美国西屋(Westinghouse)、西门子 \n(Siemens )和AEG这样的大型公司，它们电器 \n生产的数量占据了十分庞大的消费市场。而日本 \n的实际消费群体比美国或欧洲的消费群体小很 \n多，并且日本的经济体还包括大量农村人口， \n且他们的生活水平远远不及城市居民的生活水 \n平高。\n1915年，日本对中国提出了 \"二十一条\"， \n迫使中国承认日本在中国特定区域的特殊权利。 \n昭和时代(The Showa era)始于1926年年底裕 \n仁天皇的登基典礼，时代之初，它继承了大正时\n第36章 亚洲：日本( 1900—1937)\n882",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-024",
+      "ku_id": "K020",
+      "field": "来源主张",
+      "source_id": "S028",
+      "source_span": "PDF第2页",
+      "original_quote": "227 \n•简介\n在1851年的\"水晶宫博览会\" (Crystal \nPalace exhibition)之后，亨利•科尔(Henry \nCole)加强了对作为英国工业文化核心因素—\n \n设计的推动。为达到这一目的，他鼓励英国不断 \n地参与外国举办的世界展览，并在国内组织与之 \n相应的展览，还扩充了南肯辛顿博物馆(South \nKensington Museum)收藏的手工艺品，他希望 \n这些努力能激发英国设计师的想象力。他还主持 \n建立了一个分布广泛的公立设计院校联盟，这个 \n联盟的课程是以复制过去的典例为基础的。\n相对于改善国家工业城市中的拥挤状况以及 \n英国工厂里工人的恶劣工作条件，科尔和他周围 \n那群人更关注于英国的经济扩张。这对于其他人 \n而言依然如此,尤其是那些与即将为人所知的“艺 \n术与手工艺运动\"相关联的理论家和设计师们， \n他们的目的是使设计在关于工业文化条件下的生 \n活和工作可选方案的讨论中居于核心位置。\n英国历史学者、散文家托马斯•卡莱尔 \n(Tomas Carlyle)关于工业化的批评强烈影响了 \n后来成为艺术与手工艺运动设计师的约翰♦拉斯 \n金(John Ruskin)。1829年，在第一次议会改 \n革(Parliamentary Acts )于英国开始设计改革的 \n前几年，卡莱尔( 1795—1881年)在他的《时 \n代的标志》(Signs of the Times ) 一文中哀叹现\n代生活中道德和精神内容的缺失，将当下这一刻 \n命名为\"机械时代\"(Mechanical Age ),以区 \n分于之前的那个他认为更加富有英雄主义、虔诚、 \n崇高及道德的时代。卡莱尔赋予“机械\" 一词的 \n含义远比机器的控制要多得多。他关心工业化是 \n如何最大程度地改变生活方式。他的同胞们全神 \n贯注于发展精确科学，以解释和管理社会生活， \n却将所有的灵感从他们的生存中挤压出去。“借 \n助于我们在机械中的技术\"，他认为，“这已经 \n发生了，在对外部事物的管理中，我们优于其他 \n任何时代；而同时，在纯粹道德本性的任何层面， \n在精神和个性的真正尊严中，我们或许又劣于大 \n多数文明时代。\"\n克莱尔关于道德缺失的担忧在他的朋友约 \n翰•拉斯金(John Ruskin, 1819—1900 年)那里 \n获得了共鸣。拉斯金开始是一位艺术批评家， \n在转向建筑和设计之前，推崇特纳(J. M.W. \nTurner)混沌而高度情感化的绘画，但最终他又 \n转向了政治经济学。在他的《建筑的七盏灯》(7%e \nSeven Lamps of Architecture \n9 1849 年)一■书中， \n拉斯金提出了许多后来成为指导艺术与手工艺实 \n践的标志性准则：手工艺的道德、材料的诚实， \n以及置身其中的设计的简洁性。1853年，他出 \n版了《威尼斯之石》(The Stones of Venice ), \n此书延续了普金(A. W. N. Pugin )几年前关于 \n哥特艺术的论断。但是拉斯金支持较为适度的威 \n尼斯哥特式，而不是启迪了普金大多数设计的 \n大教堂的新哥特式。拉斯金并不是普金那样的 \n虔诚信徒，他对宣扬一种宗教风格并无兴趣。 \n在他的著名章节“哥特的天性”(The Nature of \nGothic)中，他越过风格而指向威尼斯建造者的 \n劳动实践，赞扬手与眼之间错综复杂的关系，他\n第10章 手工艺理想与艺术运动：英国及其他地区(1861-1915)\n250",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "evidence_id": "evd-025",
+      "ku_id": "K021",
+      "field": "来源主张",
+      "source_id": "S007",
+      "source_span": "PDF第2页",
+      "original_quote": "的持续年份是1926年至1933年。营销管理局参 \n加一些关于提升食品、原材料和商品的消费活 \n动，而这些食品、原材料和商品都来自殖民地， \n并利用各种各样的媒介—\n报纸广告、商业橱窗 \n展示材料、收音机的广播、展览、电影、论坛， \n以及大量的专门为户外展示牌设计的海报等。所 \n有的媒介活动由营销管理局的局长史蒂芬•塔伦 \n茨(Stephen Tallents, 1884—1958 )来领导，史蒂 \n芬，塔伦茨在很大程度上被看成英国公共关系的 \n创始人。除了监管大量的广告活动，广告活动最 \n后结果统计有多于600幅海报，塔伦茨还成立了 \n行销管理局的影视部，影视部由约翰•格里尔逊 \n(John Grierson )负责，而约翰，格里尔逊曾发 \n明过记录电影的某种新形式。\n营销管理局的顾问团成员中就有威廉•克洛 \n福德(William Crawfbrd, 1840—1922 )爵士，他 \n是英国广告代理商行业的领导者之一，曾经主持 \n#9 \n过公众委员会(Publicity Committee )的工作；\n顾问团还包括弗兰克•皮克(Frank Pick ),他 \n曾经是海报小组委员会(Poster Sub-Committee ) \n的负责人。营销管理局的海报活动中有早期相关 \n行为的记录，弗兰克•皮克发起了伦敦地铁系统， \n包括那些在帝国展览中展出的招贴系列。不少于 \n500个英国小城镇利用贮存物发布广告图像，可 \n见营销管理局的海报活动是随处可见的。这些海 \n报也被制作成简化的版本而被分发到英国或者海 \n外的学校里。\n这些招贴中丰富多彩的表现形式，其实不比 \n地铁系统广告缺乏表现力。在很大程度上，营销 \n管理局所雇佣的这些海报艺术家，一般都是传统 \n绘画家和插图画家，尽管他们也曾经受过巴格斯 \n大夫•布拉泽斯(Beggarstaff Brothers )的平淡\n色谱的影响［巴格斯大夫•布拉泽斯就是招贴 \n艺术家、插画家和平面设计大师威廉•尼科尔森\n(William Nicholson )与詹姆斯-普瑞德(James \nPryde)一起所用的笔名。1894年到1899年期间， \n英国艺术家威廉-尼科尔森与詹姆斯•普瑞德在 \n做平面与招贴设计合作时所用的笔名就是巴格斯 \n大夫・布拉泽斯］。这些海报艺术家，主要有杰 \n拉尔德•普赖斯(Gerald Spencer Pryse)、胡瑞 \n德 * 泰勒(Fred Taylor, 1875—1963 )、弗兰克•纽 \n伯 德(Frank Newbould, 1887—1951 )、査尔 \n斯•皮尔斯(Charles Pears, 1873—1958 )、巴纳 \n德•林托特(E. Barnard Lintott, 1875—1951 )、 \n肯尼思• D.休史密斯(Kenneth D. Shoesmith, \n1890—1939 )、艾德里安*阿林森(Adrian \nAllinson, 1890—1959 )、埃德加“安斯沃思(Edgar \nAinsworth, 1906—1975 )、F. C.赫里克(F. C. \nHerrick, 1887—1970 )和唐纳德，吉尔(MacDonald \nGill, 1884-1957 )等，其中赫里克也为展览设计 \n过正式字体，而唐纳德•吉尔已在早期伦敦地铁 \n地图设计中获得了一定的声誉。在这些艺术家中， \n唯一有着现代主义嗜好的是麦克莱特•考福尔(E. \nMcKnight Kauffer, 1890—1954 ),不过他压抑了 \n自身擅长的艺术特色以适应营销管理局的方针与 \n要求。公众从这些海报中获得殖民地意象，这加 \n强了英国管理者的角色，他们监管着殖民地环境 \n资源中高效劳动的土著劳工。\n营销管理局海报营销的潜在战略是“互补经 \n济”的表现形式，\"互补经济”意味着殖民地在 \n原材料方面的供给，于是在插图中表现的是殖民 \n地领土将自身的原材料送到英国以换取工业产品 \n和食物。英国一直努力渴求于此，是因为他们早 \n在19世纪就开始向印度输出纺织品。营销管理\n第 23 章英国(1918—1939)\n134",
+      "claim_scope": "source_claim",
+      "independence_group": "world-design-history-translated-edition",
+      "accessed_date": "2026-12-07"
+    }
+  ],
+  "structures": [
+    {
+      "id": "T01",
+      "level": "Topic",
+      "title": "工业化、生产与工匠劳动",
+      "members": [
+        "K001",
+        "K002",
+        "K008",
+        "K010",
+        "K020"
+      ],
+      "question": "机械化生产如何改变设计、劳动与工艺身份？",
+      "boundary": "限于两卷中被选取的章节论述。"
+    },
+    {
+      "id": "T02",
+      "level": "Topic",
+      "title": "现代设计与机构化教育",
+      "members": [
+        "K004",
+        "K005",
+        "K007",
+        "K009",
+        "K014",
+        "K016"
+      ],
+      "question": "设计如何进入教育、企业与工业标准的组织结构？",
+      "boundary": "记录书中对欧洲和美国案例的叙述，不作全球普遍化。"
+    },
+    {
+      "id": "T03",
+      "level": "Topic",
+      "title": "艺术运动与当代性",
+      "members": [
+        "K002",
+        "K003",
+        "K006",
+        "K017"
+      ],
+      "question": "设计运动如何在传统、原创性与社会生产之间定位？",
+      "boundary": "以书中对运动的概括为文本主张。"
+    },
+    {
+      "id": "T04",
+      "level": "Topic",
+      "title": "贸易、殖民与区域设计",
+      "members": [
+        "K011",
+        "K012",
+        "K013",
+        "K019"
+      ],
+      "question": "全球贸易和政治权力如何影响区域生产及设计转型？",
+      "boundary": "所选材料有限；需要区域史料补充。"
+    },
+    {
+      "id": "T05",
+      "level": "Topic",
+      "title": "设计作为公共传播",
+      "members": [
+        "K015",
+        "K021"
+      ],
+      "question": "展览与大众媒介如何传播设计观念和国家形象？",
+      "boundary": "仅记录本轮选取到的展览与宣传案例。"
+    },
+    {
+      "id": "H01",
+      "level": "Theme",
+      "title": "设计的社会组织条件",
+      "members": [
+        "T01",
+        "T02",
+        "T04"
+      ]
+    },
+    {
+      "id": "H02",
+      "level": "Theme",
+      "title": "设计观念的传播与转译",
+      "members": [
+        "T03",
+        "T04",
+        "T05"
+      ]
+    }
+  ],
+  "stats": {
+    "pdf_files": 45,
+    "pdf_pages": 1612,
+    "extractable_pages": 1612,
+    "text_characters": 2265461,
+    "knowledge_units": 21,
+    "claims": 25,
+    "semantic_relations": 8,
+    "source_links": 25,
+    "topics": 5,
+    "themes": 2,
+    "independent_source_groups": 1,
+    "human_reviewed_claims": 0
+  }
+}

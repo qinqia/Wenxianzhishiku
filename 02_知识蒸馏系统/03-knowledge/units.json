@@ -1,0 +1,216 @@
+[
+  {
+    "id": "K001",
+    "title": "工业革命",
+    "name_en": "Industrial Revolution",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-12ed6141f19e9a4c"
+    ]
+  },
+  {
+    "id": "K002",
+    "title": "艺术与手工艺运动",
+    "name_en": "Arts and Crafts Movement",
+    "type": "movement",
+    "role": "subject",
+    "claims": [
+      "clm-52ea318e4a07269a",
+      "clm-0f537e8a1c33d24b"
+    ]
+  },
+  {
+    "id": "K003",
+    "title": "新艺术运动",
+    "name_en": "Art Nouveau",
+    "type": "movement",
+    "role": "subject",
+    "claims": [
+      "clm-ca637e02bf834fb8",
+      "clm-2f3542367b935650",
+      "clm-a00b9f6004ef5342"
+    ]
+  },
+  {
+    "id": "K004",
+    "title": "德意志制造联盟",
+    "name_en": "Deutscher Werkbund",
+    "type": "institution",
+    "role": "subject",
+    "claims": [
+      "clm-46fe4f6816c4ac37"
+    ]
+  },
+  {
+    "id": "K005",
+    "title": "包豪斯",
+    "name_en": "Bauhaus",
+    "type": "institution",
+    "role": "subject",
+    "claims": [
+      "clm-431bb0dc4ec287dd"
+    ]
+  },
+  {
+    "id": "K006",
+    "title": "构成主义",
+    "name_en": "Constructivism",
+    "type": "movement",
+    "role": "subject",
+    "claims": [
+      "clm-c8085ad303add6ba"
+    ]
+  },
+  {
+    "id": "K007",
+    "title": "现代设计",
+    "name_en": "Modern Design",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-cb3f39ff530893e5"
+    ]
+  },
+  {
+    "id": "K008",
+    "title": "大规模生产",
+    "name_en": "Mass Production",
+    "type": "process",
+    "role": "subject",
+    "claims": [
+      "clm-0d5bbc78ad7a3859"
+    ]
+  },
+  {
+    "id": "K009",
+    "title": "设计教育",
+    "name_en": "Design Education",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-9cdaf166631256af"
+    ]
+  },
+  {
+    "id": "K010",
+    "title": "劳动分工",
+    "name_en": "Division of Labour",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-9b106027e3ee5953"
+    ]
+  },
+  {
+    "id": "K011",
+    "title": "殖民贸易",
+    "name_en": "Colonial Trade",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-661d3a9a0e7b6308"
+    ]
+  },
+  {
+    "id": "K012",
+    "title": "中国早期工业化",
+    "name_en": "Early Industrialization in China",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-aa53a249bdd75c2f"
+    ]
+  },
+  {
+    "id": "K013",
+    "title": "通商口岸",
+    "name_en": "Treaty Ports",
+    "type": "place",
+    "role": "subject",
+    "claims": [
+      "clm-b9dfc6e813727d7e"
+    ]
+  },
+  {
+    "id": "K014",
+    "title": "标准化",
+    "name_en": "Standardization",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-74c4592eb8684a8c"
+    ]
+  },
+  {
+    "id": "K015",
+    "title": "世界博览会",
+    "name_en": "World Expositions",
+    "type": "event",
+    "role": "subject",
+    "claims": [
+      "clm-05a6fcd4cd061119"
+    ]
+  },
+  {
+    "id": "K016",
+    "title": "艺术与工业结合",
+    "name_en": "Art and Industry Integration",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-78337fba83e0b5d8",
+      "clm-f7a028c8cfb6000d"
+    ]
+  },
+  {
+    "id": "K017",
+    "title": "设计现代性",
+    "name_en": "Design Modernity",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-f692ee5efe1d2d49"
+    ]
+  },
+  {
+    "id": "K018",
+    "title": "苏联艺术生产政策",
+    "name_en": "Soviet Art and Production Policy",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-fdfc0119725c7fc3"
+    ]
+  },
+  {
+    "id": "K019",
+    "title": "日本现代化与设计",
+    "name_en": "Japanese Modernization and Design",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-6ba08787fbd1c6bb"
+    ]
+  },
+  {
+    "id": "K020",
+    "title": "工艺生产",
+    "name_en": "Craft Production",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-02bf93caf51d6ae9"
+    ]
+  },
+  {
+    "id": "K021",
+    "title": "公共宣传设计",
+    "name_en": "Publicity Design",
+    "type": "concept",
+    "role": "subject",
+    "claims": [
+      "clm-51fd4c73314d918d"
+    ]
+  }
+]
