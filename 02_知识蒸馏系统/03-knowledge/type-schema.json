@@ -1,23 +1,90 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "knowledge_unit_types": [
-    {"id":"person","label":"人物","description":"文献中有生卒年、身份或行动记录的历史人物。"},
-    {"id":"institution","label":"机构","description":"学校、协会、工厂、公司、工作室、政府部门等组织。"},
-    {"id":"place","label":"地点","description":"国家、城市、地区或其他具有设计史语境的地理实体。"},
-    {"id":"work","label":"作品","description":"文献中明确题名的设计、艺术、建筑、产品或其他作品。"},
-    {"id":"publication","label":"出版物","description":"文献中明确题名的书籍、杂志、报纸、期刊及其他出版物。"},
-    {"id":"term","label":"术语","description":"设计运动、风格、工艺、生产方式和理论概念。"},
-    {"id":"program","label":"课程/计划","description":"设计教育课程、培训、政府或行业项目。"},
-    {"id":"event","label":"事件","description":"战争、革命、博览会及其他有明确名称的历史事件。"}
+    {
+      "id": "person",
+      "label": "人物",
+      "description": "可指认到的自然人；来源有实质陈述。"
+    },
+    {
+      "id": "family",
+      "label": "家族",
+      "description": "以血缘、婚姻或收养维系的亲缘群体。"
+    },
+    {
+      "id": "institution",
+      "label": "机构",
+      "description": "由章程、职务或加入程序组织，且不直接行使公共权力的组织。"
+    },
+    {
+      "id": "political_entity",
+      "label": "政治主体",
+      "description": "具有立法、征税、司法、外交或行政强制能力的统治实体。"
+    },
+    {
+      "id": "civilization",
+      "label": "文明",
+      "description": "已进入国家阶段的最大社会文化单位。"
+    },
+    {
+      "id": "culture",
+      "label": "文化",
+      "description": "无固定组织边界、弥散共享的实践、形态、传统或运动。"
+    },
+    {
+      "id": "place",
+      "label": "地点",
+      "description": "可定位的地理实体。"
+    },
+    {
+      "id": "building",
+      "label": "建筑",
+      "description": "被建造、不可移动且可进入的建筑实体。"
+    },
+    {
+      "id": "work",
+      "label": "作品",
+      "description": "被制作、可移动或可观看触摸的造物。"
+    },
+    {
+      "id": "publication",
+      "label": "出版物",
+      "description": "经刊行、具有书目身份的文本。"
+    },
+    {
+      "id": "archive",
+      "label": "档案",
+      "description": "未刊行的文献或档案材料。"
+    },
+    {
+      "id": "term",
+      "label": "术语",
+      "description": "可独立定义并指向具体词项的术语。"
+    },
+    {
+      "id": "idea",
+      "label": "观念",
+      "description": "需由多个术语说明的思想整体或主张。"
+    },
+    {
+      "id": "event",
+      "label": "事件",
+      "description": "有起止时间与参与者的一次性发生。"
+    },
+    {
+      "id": "procedure",
+      "label": "工序",
+      "description": "可重复、有角色与步骤的操作过程。"
+    }
   ],
   "evidence_model": {
-    "source_link":"知识元所依据的来源文件，不代表语义关系。",
-    "page_reference":"PDF页码按文件内页序计数。",
-    "review_status":"自动抽取的知识元和主张需人工复核；human_reviewed=false表示尚未复核。"
+    "source_link": "知识元对应的来源文件；仅表示出处，不等于语义关系。",
+    "page_reference": "页码按 PDF 文件内物理页序计数；保存解析块原文及块坐标（可用时）。",
+    "review_status": "自动抽取项默认为 pending；通过准入四问和语义审阅后才可改为 admitted。"
   },
   "relation_model": {
-    "explicit":"由来源页面直接支持的语义关系，记录于relations.json。",
-    "inferred":"co-mention-same-page规则生成；仅表示两个名称在同一来源PDF页共现，记录支持页，不代表因果关系。",
-    "visualized":"显式关系与规则推导关系之和；来源文件链接单独保存在图谱数据中。"
+    "explicit": "来源直接支持并经过语义判读的关系，记录于 relations.json。",
+    "inferred": "规则生成的共页或邻近页候选，仅为上下文检索线索，不是已核实关系。",
+    "visualized": "显式关系与限额抽样后的候选关系；单页共现用极淡点线显示。"
   }
 }

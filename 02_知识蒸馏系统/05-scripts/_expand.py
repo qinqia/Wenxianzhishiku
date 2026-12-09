@@ -1,12 +1,13 @@
 """从45份PDF的页级文本补充可追溯知识元。所有新条目均需人工复核。"""
 from pathlib import Path
 from collections import defaultdict, Counter
-import hashlib, json, re
+import hashlib, json, re, unicodedata
 
 ROOT=Path(__file__).resolve().parents[2]
 SYS=ROOT/'02_知识蒸馏系统'; SRC=SYS/'02-sources'; KNOW=SYS/'03-knowledge'
 registry=json.loads((SRC/'registry.json').read_text(encoding='utf-8'))
-pages=[json.loads(x) for x in (SRC/'pages.jsonl').read_text(encoding='utf-8').splitlines()]
+page_file=SRC/'parser-pages.jsonl' if (SRC/'parser-pages.jsonl').exists() else SRC/'pages.jsonl'
+pages=[json.loads(x) for x in page_file.read_text(encoding='utf-8').splitlines()]
 by_source=defaultdict(list)
 for p in pages: by_source[p['source_id']].append(p)
 source_titles={s['source_id']:s['title'] for s in registry}
@@ -20,13 +21,17 @@ units=list(base_units); claims=list(base_claims); evidence=list(base_evidence); 
 review_path=KNOW/'evidence/_claim_reviews.jsonl'
 if review_path.exists():
     reviews=[json.loads(x) for x in review_path.read_text(encoding='utf-8').splitlines() if x.strip()]
-type_map={'concept':'term','movement':'term','process':'term','institution':'institution','place':'place','event':'event'}
+type_map={'concept':'term','movement':'culture','process':'procedure','program':'procedure','institution':'institution','place':'place','event':'event'}
 for unit in units:
     unit['type']=type_map.get(unit.get('type'),unit.get('type','term'))
     if not unit.get('primary_source_id'):
         c=next((x for x in claims if x['ku_id']==unit['id']),None)
         if c: unit['primary_source_id']=c['source_id']
+def surface_key(value):
+    value=unicodedata.normalize('NFKD',str(value or '')).encode('ascii','ignore').decode('ascii').casefold()
+    return re.sub(r'[^a-z0-9]+',' ',value).strip()
 used_titles={re.sub(r'\s+','',u['title']).casefold() for u in units}
+used_surfaces={surface_key(v) for u in units for v in [u.get('title',''),u.get('name_en',''),*u.get('aliases',[])] if surface_key(v)}
 existing_by_id={u['id']:u for u in units}
 
 def clean(s): return re.sub(r'\s+',' ',s).strip()
@@ -127,12 +132,66 @@ events=choose_spread(lexical_candidates(event_terms,'event'),40)
 program_terms='''基础课程 预科课程 包豪斯预科课程 初步课程 设计课程 教学计划 课程设置 工业设计教育 工艺美术教育 设计改革计划 艺术教育计划 职业培训 设计师培训 教师培训 教育改革 设计教育改革 劳动教育计划 艺术与生产计划'''.split()
 programs=choose_spread(lexical_candidates(program_terms,'program'),20)
 
-selected=people_selected+works+publications+institutions+places+terms+events+programs
+# Parenthetical Latin names and titles are frequent in the chapter text (people, works,
+# institutions, publications, movements, and events). Preserve each as a sourced candidate;
+# classify from nearby labels and keep every record explicitly awaiting human review.
+paren_re=re.compile(r'[（(]([^（）()\n]{2,100})[）)]')
+latin_name_re=re.compile(r"[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿÀ-ÖØ-öø-ÿ.'’\-]*(?:\s+(?:[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÿÀ-ÖØ-öø-ÿ.'’\-]*|de|del|van|von|di|la|le|der|and|of|the|du|des|da|dos|bin|al)){1,5}")
+parenthetical_candidates={}
+control_starts={'see','figure','fig','table','chapter','plate','photo','courtesy','source','page','vol','no'}
+for p in pages:
+    if p['source_id'] in {'S001','S003','S022','S045'}:continue
+    text=p['text']
+    for m in paren_re.finditer(text):
+        inner=clean(m.group(1))
+        lm=latin_name_re.search(inner)
+        if not lm:continue
+        name=clean(lm.group()).strip(' .,-;:')
+        words=name.split()
+        if not 2<=len(words)<=6 or len(name)<5 or words[0].casefold().strip('.') in control_starts:continue
+        key=surface_key(name)
+        if len(key.split())<2 or not key:continue
+        before=text[max(0,m.start()-100):m.start()]
+        after=text[m.end():min(len(text),m.end()+100)]
+        ctx=before+' '+inner+' '+after
+        cn=re.search(r'([\u4e00-\u9fff·•・]{2,10})\s*$',before)
+        cn_alias=clean(cn.group(1)).strip('的和与及、，。；：') if cn else ''
+        life_match=re.search(r'(?:18|19|20)\d{2}\s*[—–\-一至~～]\s*(?:(?:18|19|20)\d{2}|卒年不详|生年不详)',inner)
+        life=bool(life_match)
+        low=(name+' '+ctx).casefold()
+        if life or re.search(r'生卒|生于|卒于|设计师|建筑师|画家|艺术家|作家|摄影师|雕塑家|教授|学者',ctx):kind='person'
+        elif re.search(r'Family|Dynasty|Clan|Household|家族|王朝|宗族',low,re.I):kind='family'
+        elif re.search(r'Empire|Kingdom|Republic|Government|Nation|State\b|政权|帝国|王国|共和国|政府',low,re.I):kind='political_entity'
+        elif re.search(r'Civilization|文明',low,re.I):kind='civilization'
+        elif re.search(r'Company|Corporation|University|College|School|Institute|Institution|Association|Society|Museum|Gallery|Factory|Studio|Press|Publishing|Department|Ministry|Committee|Council|Bureau|Union|Organization|Organisation|Ltd\b|Inc\b|公司|大学|学院|协会|学会|博物馆|研究所|出版社|工作室|工厂|委员会',low,re.I):kind='institution'
+        elif re.search(r'Exhibition|Exposition|World Fair|World’s Fair|International Fair|War\b|Revolution|Congress|Festival|博览会|展览会|革命|战争',low,re.I):kind='event'
+        elif re.search(r'Course|Curriculum|Program|Programme|Project|Plan|Scheme|课程|计划|项目|培训|Method|Process|Technique|Procedure|Production|工艺|工序|生产方式|制作方法',low,re.I):kind='procedure'
+        elif re.search(r'Magazine|Journal|Newspaper|Gazette|Review|Weekly|Monthly|Annual|刊|报|杂志|期刊|Book|书籍',low,re.I):kind='publication'
+        elif re.search(r'Manuscript|Letter|Document|Diary|Archive|档案|书信|手稿|文书|日记',low,re.I):kind='archive'
+        elif re.search(r'Movement|Style|ism\b|Culture|Tradition|文化|运动|风格|主义',low,re.I):kind='culture'
+        elif re.search(r'Theory|Concept|Ideology|Philosophy|Principle|观念|理论|思想|理念',low,re.I):kind='idea'
+        elif re.search(r'City|Town|Country|Province|Region|River|Island|Street|巴黎|伦敦|柏林|纽约|城市|国家|地区',low,re.I):kind='place'
+        elif re.search(r'Palace|Hall|House|Station|Church|Bridge|Building|Theatre|Theater|建筑|宫殿|车站|桥梁|教堂|住宅',low,re.I):kind='building'
+        elif re.search(r'Term|术语|定义',low,re.I):kind='term'
+        else:kind='work'
+        # Prefer the cleanest evidence span when a surface form appears more than once.
+        score=(5 if life else 0)+(2 if cn_alias else 0)+(1 if len(words)>=2 else 0)
+        cand=dict(source_id=p['source_id'],pdf_page=p['pdf_page'],title=name,name_en='',aliases=[cn_alias] if cn_alias else [],quote=p['text'],score=score,kind=kind,life=clean(life_match.group()) if life_match else '')
+        old=parenthetical_candidates.get(key)
+        if old is None or cand['score']>old['score']:parenthetical_candidates[key]=cand
+
+selected=people_selected+works+publications+institutions+places+terms+events+programs+list(parenthetical_candidates.values())
 new_items=[]
 for item in selected:
-    # No duplicate title across types. Existing canonical KUs always win over mined candidates.
+    # Normalize legacy labels to the 15 classes defined by the manual.
+    item['kind']=type_map.get(item['kind'],item['kind'])
+    # Existing canonical records win over surface-form candidates across all aliases.
     title=item['title'] or item['name_en']
-    if not add_title_key(title):continue
+    surfaces=[title,item.get('name_en',''),*item.get('aliases',[])]
+    keys={surface_key(v) for v in surfaces if surface_key(v)}
+    title_key=re.sub(r'\s+','',title).casefold()
+    if not title or title_key in used_titles or keys & used_surfaces:continue
+    used_titles.add(title_key);used_surfaces.update(keys)
     new_items.append(item)
 
 start=len(units)+1
@@ -140,8 +199,10 @@ for idx,item in enumerate(new_items,start):
     kid=f'K{idx:03d}'; title=item['title'] or item['name_en']; sid=item['source_id']; page=item['pdf_page']
     if item['kind']=='person':
         alias=f"（{item['name_en']}）" if item['name_en'] else ''
-        statement=f"原文记载人物“{title}{alias}”的生卒年份为{item['life']}。"
-        field='人物生卒'; scope='source_fact'
+        if item.get('life'):
+            statement=f"原文记载人物“{title}{alias}”的生卒年份为{item['life']}。";field='人物生卒';scope='source_fact'
+        else:
+            statement=f"原文第{page}页括号或图注中出现人物名称候选“{title}”。";field='人物名称';scope='source_mention'
     elif item['kind'] in ('work','publication'):
         statement=f"原文第{page}页出现题名《{title}》，归档为{'出版物' if item['kind']=='publication' else '作品'}知识元。"
         field='题名'; scope='source_mention'
@@ -155,15 +216,16 @@ for idx,item in enumerate(new_items,start):
     elif item['kind']=='program':
         statement=f"原文第{page}页提及设计教育或行业项目“{title}”。";field='项目';scope='source_mention'
     else:
-        statement=f"原文第{page}页出现术语“{title}”。";field='术语';scope='source_mention'
+        label={'term':'术语','idea':'观念','culture':'文化','work':'作品','publication':'出版物','archive':'档案','person':'人物','family':'家族','institution':'机构','political_entity':'政治主体','civilization':'文明','place':'地点','building':'建筑','event':'事件','procedure':'工序'}.get(item['kind'],'知识元')
+        statement=f"原文第{page}页括号或图注中出现名称“{title}”，按词项规则归为{label}候选。";field=label;scope='source_mention'
     fingerprint=hashlib.sha256((statement+item['quote']).encode()).hexdigest()
     cid='clm-'+hashlib.sha256(f'{kid}|{sid}|{page}|{statement}'.encode()).hexdigest()[:16]
     eid=f'evd-{len(evidence)+1:05d}'
-    unit=dict(id=kid,title=title,name_en=item['name_en'],aliases=item['aliases'],type=item['kind'],role='subject',claims=[cid],primary_source_id=sid,extraction_method='规则辅助抽取，待人工复核')
+    unit=dict(id=kid,title=title,name_en=item['name_en'],aliases=item['aliases'],type=item['kind'],role='subject',claims=[cid],primary_source_id=sid,extraction_method='基于VLM+OCR页块/括号专名候选抽取，类型待人工复核',admission_status='pending')
     units.append(unit)
     claims.append(dict(id=cid,ku_id=kid,text=statement,source_id=sid,pdf_page=page,evidence_id=eid,fingerprint=fingerprint))
     evidence.append(dict(evidence_id=eid,ku_id=kid,field=field,source_id=sid,source_span=f'PDF第{page}页',original_quote=item['quote'],claim_scope=scope,independence_group='world-design-history-translated-edition',accessed_date='2026-12-07'))
-    reviews.append(dict(claim_id=cid,outcome='candidate_needs_human_review',review_method='规则辅助实体抽取',human_reviewed=False,fingerprint=fingerprint,reason='实体类型和页码由名称模式/词表候选生成；请人工核对名称、类型及上下文。'))
+    reviews.append(dict(claim_id=cid,outcome='candidate_needs_human_review',review_method='规则辅助实体抽取',human_reviewed=False,fingerprint=fingerprint,reason='名称由VLM+OCR页块中的括号/专名线索抽取；局部上下文不足以通过准入四问，当前为pending候选，需人工核对后再admit。'))
 
 # Put each knowledge unit under its cited chapter in the browseable topic structure.
 for sid,title in source_titles.items():
@@ -173,7 +235,7 @@ for sid,title in source_titles.items():
 
 stats=json.loads((SYS/'04-processing/statistics.json').read_text(encoding='utf-8'))
 type_counts=dict(Counter(u['type'] for u in units))
-stats.update(knowledge_units=len(units),claims=len(claims),semantic_relations=len(relations),source_links=len(claims),topics=sum(x.get('level')=='Topic' for x in structures),themes=sum(x.get('level')=='Theme' for x in structures),type_counts=type_counts,automatically_added_units=len(new_items),human_reviewed_claims=0,sources_with_knowledge_units=len({c['source_id'] for c in claims}))
+stats.update(knowledge_units=len(units),admitted_knowledge_units=sum(u.get('admission_status')!='pending' for u in units),pending_knowledge_candidates=sum(u.get('admission_status')=='pending' for u in units),claims=len(claims),semantic_relations=len(relations),source_links=len(claims),topics=sum(x.get('level')=='Topic' for x in structures),themes=sum(x.get('level')=='Theme' for x in structures),type_counts=type_counts,automatically_added_units=len(new_items),human_reviewed_claims=0,sources_with_knowledge_units=len({c['source_id'] for c in claims}),parser_source='content_list_v2 VLM+OCR normalized pages')
 links=[dict(id='L-'+c['id'],subject=c['source_id'],predicate='提供证据',object=c['ku_id'],kind='source_link',claim_id=c['id']) for c in claims]
 graph=dict(nodes=units+source_nodes,links=relations+links,claims=claims,evidence=evidence,structures=structures,stats=stats)
 def dump(path,obj):
@@ -184,4 +246,5 @@ review_path.write_text('\n'.join(json.dumps(x,ensure_ascii=False) for x in revie
 (KNOW/'data.js').write_text('window.KDS='+json.dumps(graph,ensure_ascii=False)+';',encoding='utf-8')
 (SYS/'04-processing/statistics.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Knowledge units:',len(units),'new:',len(new_items),'types:',json.dumps(type_counts,ensure_ascii=False))
+print('Parenthetical named-item candidates:',len(parenthetical_candidates),'; all generated claims require human review.')
 print('Sources with claims:',stats['sources_with_knowledge_units'],'of',len(registry),'PDFs; all generated claims require human review.')
